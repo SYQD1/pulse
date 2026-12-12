@@ -9,6 +9,20 @@
   &nbsp;·&nbsp; أندرويد &nbsp;·&nbsp; أندرويد 7 &nbsp;·&nbsp; Android TV &nbsp;·&nbsp; ويندوز
 </p>
 
+## 🌐 موقع Pulse
+
+<p align="center">
+  <a href="https://pulse-player-dev.pages.dev"><img src="docs/img/site-ar.png" alt="موقع Pulse" width="100%"></a>
+</p>
+
+موقع التطبيق الرسمي: **[pulse-player-dev.pages.dev](https://pulse-player-dev.pages.dev)**
+
+- **تحميل مباشر** لكل النسخ: الكمبيوتر، والجوال، والتلفاز، والجوالات القديمة، والآيفون (قريباً).
+- **زر تحميل ذكي** يعرف جهازك ويعطيك النسخة المناسبة.
+- **دائماً محدّث**: الروابط والنسخ والأحجام تنسحب من آخر إصدار هنا على GitHub.
+- **عربي وإنگليزي**: [النسخة العربية](https://pulse-player-dev.pages.dev/?lang=ar) · [English](https://pulse-player-dev.pages.dev/?lang=en)
+- ملفات الموقع موجودة بمجلد [`docs`](docs).
+
 ## شنو هو Pulse؟
 
 **Pulse** مشغّل موسيقى مجاني وبدون إعلانات. تبحث عن أي أغنية وتشغلها فوراً، وتسوي قوائمك، وتنزّل الأغاني وتسمعها بدون إنترنت. يشتغل على الجوال والتلفاز والكمبيوتر، ومكتبتك تنتقل بين الأجهزة.

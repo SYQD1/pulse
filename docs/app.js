@@ -61,7 +61,10 @@
   // Arabic text lives in the HTML; remember it so switching back restores it.
   document.querySelectorAll('[data-i18n]').forEach(el => { if (!(el.dataset.i18n in AR)) AR[el.dataset.i18n] = el.textContent; });
 
-  let lang = localStorage.getItem('pulse-site-lang') || ((navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'en');
+  // ?lang=ar or ?lang=en in the link picks the language (handy for sharing).
+  const urlLang = new URLSearchParams(location.search).get('lang');
+  let lang = (urlLang === 'ar' || urlLang === 'en') ? urlLang
+    : localStorage.getItem('pulse-site-lang') || ((navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'en');
   const tr = (k) => (lang === 'en' ? EN : AR)[k] ?? AR[k] ?? k;
 
   function applyLang() {
