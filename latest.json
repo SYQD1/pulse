@@ -1,0 +1,17 @@
+{
+  "android": {
+    "versionCode": 16,
+    "versionName": "1.7.1",
+    "tag": "v1.7.1",
+    "files": {
+      "standard": "Pulse-1.7.1.apk",
+      "oldPhone": "Pulse-Old-Phone-1.7.1.apk",
+      "tv": "Pulse-TV-1.7.1.apk"
+    }
+  },
+  "desktop": {
+    "version": "1.2.1",
+    "tag": "v1.7.1",
+    "file": "Pulse-Setup-1.2.1.exe"
+  }
+}
