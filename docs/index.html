@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulse — موسيقاك بكل مكان</title>
+  <meta name="description" content="Pulse: free music player for Android, Android TV and Windows. Fast search, offline downloads, phone sync and automatic updates.">
+  <meta name="theme-color" content="#0c0c0f">
+  <meta property="og:title" content="Pulse">
+  <meta property="og:description" content="Music for your phone, TV and PC.">
+  <meta property="og:image" content="img/icon.png">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="notes" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand" aria-label="Pulse">
+        <img src="img/icon.png" alt="" width="36" height="36">
+        <span>Pulse</span>
+      </a>
+      <nav class="links" id="links">
+        <a href="#features" data-i18n="nav.features">المميزات</a>
+        <a href="#screens" data-i18n="nav.screens">الصور</a>
+        <a href="#download" data-i18n="nav.download">التحميل</a>
+        <a href="#faq" data-i18n="nav.faq">الأسئلة</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang" id="langBtn" type="button" aria-label="Language">EN</button>
+        <a href="#download" class="btn btn-sm" data-i18n="nav.get">حمّل الآن</a>
+        <button class="burger" id="burger" type="button" aria-label="Menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero wrap">
+      <div class="hero-text reveal">
+        <span class="pill"><span class="dot"></span><span data-i18n="hero.badge">مجاني · بدون إعلانات · بدون حساب</span></span>
+        <h1><span data-i18n="hero.title1">موسيقاك</span> <span class="gold" data-i18n="hero.title2">بكل مكان</span></h1>
+        <p class="lead" data-i18n="hero.lead">ابحث عن أي أغنية وشغّلها فوراً، نزّلها وسمعها بدون إنترنت، وخلّي مكتبتك وياك على الجوال والتلفاز والكمبيوتر.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg" id="smartBtn" href="#download">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>
+            <span id="smartLabel" data-i18n="hero.cta">حمّل Pulse</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#download" data-i18n="hero.all">كل النسخ</a>
+        </div>
+        <p class="hero-meta" id="smartMeta"></p>
+        <div class="platforms">
+          <span title="Windows"><svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7H3zM11.5 4.3 21 3v8.4h-9.5zM3 12.6h7.5v7L3 18.5zM11.5 12.6H21V21l-9.5-1.3z"/></svg></span>
+          <span title="Android"><svg viewBox="0 0 24 24"><path d="M7 9h10v8a1 1 0 0 1-1 1h-1v3h-2v-3h-2v3H9v-3H8a1 1 0 0 1-1-1zM4.5 9a1 1 0 0 1 1 1v5a1 1 0 0 1-2 0v-5a1 1 0 0 1 1-1zm15 0a1 1 0 0 1 1 1v5a1 1 0 0 1-2 0v-5a1 1 0 0 1 1-1zM7.2 8A5 5 0 0 1 9.4 4.5L8.3 3.2l.6-.4 1.2 1.4a5 5 0 0 1 3.8 0l1.2-1.4.6.4-1.1 1.3A5 5 0 0 1 16.8 8z"/></svg></span>
+          <span title="Android TV"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v9h16V7zm4 13h8v1.5H8z"/></svg></span>
+          <span title="iOS" class="soon-ico"><svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5a4.3 4.3 0 0 0-3.4-1.8c-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8a4.5 4.5 0 0 0-3.8 2.3c-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2-1.1 2.8-2.3a9.5 9.5 0 0 0 1.3-2.6 4 4 0 0 1-2.5-3.8zM14.1 5.8A4 4 0 0 0 15 2.9a4.1 4.1 0 0 0-2.7 1.4 3.8 3.8 0 0 0-1 2.8 3.4 3.4 0 0 0 2.8-1.3z"/></svg></span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" style="--d:.15s">
+        <div class="phone">
+          <img src="img/home.png" alt="Pulse app home screen" width="300" height="645">
+        </div>
+        <div class="float-card fc1">
+          <img src="img/icon.png" alt="" width="40" height="40">
+          <div><b data-i18n="hero.card1">يشتغل الآن</b><small data-i18n="hero.card1s">ساعة ذهبية · نوفا</small></div>
+          <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="float-card fc2">
+          <span class="ok">✓</span>
+          <div><b data-i18n="hero.card2">انحفظت بدون نت</b><small data-i18n="hero.card2s">12 أغنية</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="wrap stats reveal">
+      <div><b>4</b><span data-i18n="stats.devices">أنواع أجهزة</span></div>
+      <div><b>0</b><span data-i18n="stats.ads">إعلانات</span></div>
+      <div><b>100%</b><span data-i18n="stats.free">مجاني</span></div>
+      <div><b>AR · EN</b><span data-i18n="stats.lang">لغتين</span></div>
+    </section>
+
+    <!-- Features -->
+    <section class="wrap section" id="features">
+      <div class="head reveal">
+        <span class="eyebrow" data-i18n="feat.eyebrow">المميزات</span>
+        <h2 data-i18n="feat.title">كل اللي تحتاجه حتى تسمع</h2>
+      </div>
+      <div class="grid features">
+        <article class="card reveal"><div class="ic">🔍</div><h3 data-i18n="f1.t">بحث سريع</h3><p data-i18n="f1.d">أي أغنية أو فنان، والتشغيل يبدي خلال ثواني.</p></article>
+        <article class="card reveal" style="--d:.05s"><div class="ic">⬇️</div><h3 data-i18n="f2.t">بدون إنترنت</h3><p data-i18n="f2.d">نزّل أغنية أو قائمة كاملة وسمعها وين ما تكون.</p></article>
+        <article class="card reveal" style="--d:.1s"><div class="ic">🔄</div><h3 data-i18n="f3.t">مزامنة الجوال والكمبيوتر</h3><p data-i18n="f3.d">برقم من 6 أرقام على نفس الواي فاي، وما ينمسح شي.</p></article>
+        <article class="card reveal" style="--d:.15s"><div class="ic">🎤</div><h3 data-i18n="f4.t">كلمات الأغاني</h3><p data-i18n="f4.d">كلمات متزامنة وية الصوت سطر بسطر.</p></article>
+        <article class="card reveal"><div class="ic">📋</div><h3 data-i18n="f5.t">استيراد القوائم</h3><p data-i18n="f5.d">الصق رابط قائمة Spotify أو YouTube وتنضاف.</p></article>
+        <article class="card reveal" style="--d:.05s"><div class="ic">📺</div><h3 data-i18n="f6.t">نسخة للتلفاز</h3><p data-i18n="f6.d">تشتغل بالريموت على Android TV.</p></article>
+        <article class="card reveal" style="--d:.1s"><div class="ic">⬆️</div><h3 data-i18n="f7.t">تحديث تلقائي</h3><p data-i18n="f7.d">التطبيق يگلك لما تنزل نسخة جديدة ويحدّث بضغطة.</p></article>
+        <article class="card reveal" style="--d:.15s"><div class="ic">🌙</div><h3 data-i18n="f8.t">تصميم داكن وذهبي</h3><p data-i18n="f8.d">أنميشن ناعم، وعربي كامل من اليمين لليسار.</p></article>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section class="section screens" id="screens">
+      <div class="wrap head reveal">
+        <span class="eyebrow" data-i18n="scr.eyebrow">صور من التطبيق</span>
+        <h2 data-i18n="scr.title">بسيط، سريع، وحلو</h2>
+      </div>
+      <div class="strip reveal" id="strip">
+        <figure><img src="img/now-playing.png" alt="" loading="lazy" width="240" height="516"><figcaption data-i18n="scr.np">شاشة التشغيل</figcaption></figure>
+        <figure><img src="img/search.png" alt="" loading="lazy" width="240" height="516"><figcaption data-i18n="scr.search">البحث</figcaption></figure>
+        <figure><img src="img/library.png" alt="" loading="lazy" width="240" height="516"><figcaption data-i18n="scr.lists">القوائم</figcaption></figure>
+        <figure><img src="img/liked.png" alt="" loading="lazy" width="240" height="516"><figcaption data-i18n="scr.liked">المفضلة</figcaption></figure>
+        <figure><img src="img/update-banner.png" alt="" loading="lazy" width="240" height="516"><figcaption data-i18n="scr.update">التحديث</figcaption></figure>
+        <figure><img src="img/settings.png" alt="" loading="lazy" width="240" height="516"><figcaption data-i18n="scr.settings">الإعدادات</figcaption></figure>
+      </div>
+      <p class="wrap note-small" data-i18n="scr.note">الأغاني والأغلفة بالصور أمثلة للعرض بس.</p>
+    </section>
+
+    <!-- Download -->
+    <section class="wrap section" id="download">
+      <div class="head reveal">
+        <span class="eyebrow" data-i18n="dl.eyebrow">التحميل</span>
+        <h2 data-i18n="dl.title">اختار جهازك</h2>
+        <p class="sub" data-i18n="dl.sub">تحميل مباشر لآخر نسخة. إذا عندك نسخة قديمة، نصّب فوقها ومكتبتك تبقى.</p>
+      </div>
+      <div class="grid downloads">
+        <article class="dl reveal" data-key="pc">
+          <div class="dl-ic"><svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7H3zM11.5 4.3 21 3v8.4h-9.5zM3 12.6h7.5v7L3 18.5zM11.5 12.6H21V21l-9.5-1.3z"/></svg></div>
+          <h3 data-i18n="dl.pc">كمبيوتر ويندوز</h3>
+          <p data-i18n="dl.pcReq">ويندوز 10 و 11 (64 بت)</p>
+          <div class="dl-meta"><span class="ver">—</span><span class="size"></span></div>
+          <a class="btn btn-block" href="#" data-dl="pc"><span data-i18n="dl.btnExe">تحميل EXE</span></a>
+        </article>
+        <article class="dl reveal" style="--d:.05s" data-key="standard">
+          <div class="dl-ic"><svg viewBox="0 0 24 24"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v13h10V5zm4 14.5a1 1 0 1 0 2 0 1 1 0 0 0-2 0z"/></svg></div>
+          <h3 data-i18n="dl.apk">جوال أندرويد</h3>
+          <p data-i18n="dl.apkReq">أندرويد 8 وأحدث</p>
+          <div class="dl-meta"><span class="ver">—</span><span class="size"></span></div>
+          <a class="btn btn-block" href="#" data-dl="standard"><span data-i18n="dl.btnApk">تحميل APK</span></a>
+        </article>
+        <article class="dl reveal" style="--d:.1s" data-key="tv">
+          <div class="dl-ic"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v9h16V7zm4 13h8v1.5H8z"/></svg></div>
+          <h3 data-i18n="dl.tv">تلفاز Android TV</h3>
+          <p data-i18n="dl.tvReq">أندرويد 9 وأحدث · بالريموت</p>
+          <div class="dl-meta"><span class="ver">—</span><span class="size"></span></div>
+          <a class="btn btn-block" href="#" data-dl="tv"><span data-i18n="dl.btnApk">تحميل APK</span></a>
+        </article>
+        <article class="dl reveal" style="--d:.15s" data-key="oldPhone">
+          <div class="dl-ic"><svg viewBox="0 0 24 24"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v12h8V5zm3 14a1 1 0 1 0 2 0 1 1 0 0 0-2 0z"/></svg></div>
+          <h3 data-i18n="dl.old">جوالات قديمة</h3>
+          <p data-i18n="dl.oldReq">أندرويد 7</p>
+          <div class="dl-meta"><span class="ver">—</span><span class="size"></span></div>
+          <a class="btn btn-block" href="#" data-dl="oldPhone"><span data-i18n="dl.btnApk">تحميل APK</span></a>
+        </article>
+        <article class="dl soon reveal" style="--d:.2s">
+          <span class="soon-badge" data-i18n="dl.soon">قريباً</span>
+          <div class="dl-ic"><svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5a4.3 4.3 0 0 0-3.4-1.8c-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8a4.5 4.5 0 0 0-3.8 2.3c-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2-1.1 2.8-2.3a9.5 9.5 0 0 0 1.3-2.6 4 4 0 0 1-2.5-3.8zM14.1 5.8A4 4 0 0 0 15 2.9a4.1 4.1 0 0 0-2.7 1.4 3.8 3.8 0 0 0-1 2.8 3.4 3.4 0 0 0 2.8-1.3z"/></svg></div>
+          <h3>iPhone · iOS</h3>
+          <p data-i18n="dl.iosReq">نشتغل عليها</p>
+          <div class="dl-meta"><span class="ver">—</span></div>
+          <span class="btn btn-block btn-disabled" aria-disabled="true" data-i18n="dl.soon">قريباً</span>
+        </article>
+      </div>
+      <p class="all-releases reveal"><a href="https://github.com/SYQD1/pulse/releases" target="_blank" rel="noopener" data-i18n="dl.all">كل النسخ السابقة على GitHub ←</a></p>
+    </section>
+
+    <!-- Install steps -->
+    <section class="wrap section" id="install">
+      <div class="head reveal">
+        <span class="eyebrow" data-i18n="ins.eyebrow">التثبيت</span>
+        <h2 data-i18n="ins.title">ثلاث خطوات وخلص</h2>
+      </div>
+      <div class="tabs reveal" role="tablist">
+        <button class="tab active" data-tab="phone" role="tab" data-i18n="ins.phone">الجوال</button>
+        <button class="tab" data-tab="tv" role="tab" data-i18n="ins.tv">التلفاز</button>
+        <button class="tab" data-tab="pc" role="tab" data-i18n="ins.pc">الكمبيوتر</button>
+      </div>
+      <div class="steps reveal">
+        <ol class="pane active" data-pane="phone">
+          <li><b>1</b><span data-i18n="ins.p1">نزّل ملف الـ APK وافتحه.</span></li>
+          <li><b>2</b><span data-i18n="ins.p2">إذا گالك "غير مسموح"، فعّل "السماح من هذا المصدر" وارجع.</span></li>
+          <li><b>3</b><span data-i18n="ins.p3">اضغط تثبيت، وخلص.</span></li>
+        </ol>
+        <ol class="pane" data-pane="tv">
+          <li><b>1</b><span data-i18n="ins.t1">انقل ملف Pulse-TV للتلفاز بفلاشة أو بتطبيق Send Files to TV.</span></li>
+          <li><b>2</b><span data-i18n="ins.t2">فعّل "مصادر غير معروفة" من إعدادات الأمان.</span></li>
+          <li><b>3</b><span data-i18n="ins.t3">افتح الملف واضغط تثبيت. Pulse يطلع بشاشة التلفاز الرئيسية.</span></li>
+        </ol>
+        <ol class="pane" data-pane="pc">
+          <li><b>1</b><span data-i18n="ins.c1">نزّل Pulse-Setup وشغّله.</span></li>
+          <li><b>2</b><span data-i18n="ins.c2">إذا طلع تحذير ويندوز الأزرق: More info ← Run anyway.</span></li>
+          <li><b>3</b><span data-i18n="ins.c3">اضغط Install، والبرنامج يفتح وحده.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="wrap section" id="faq">
+      <div class="head reveal">
+        <span class="eyebrow" data-i18n="faq.eyebrow">الأسئلة</span>
+        <h2 data-i18n="faq.title">أسئلة شائعة</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal"><summary data-i18n="q1">يحتاج حساب أو اشتراك؟</summary><p data-i18n="a1">لا. مجاني بالكامل، بدون تسجيل وبدون إعلانات، وبياناتك تبقى على جهازك.</p></details>
+        <details class="reveal"><summary data-i18n="q2">إذا حدّثت، تروح مكتبتي؟</summary><p data-i18n="a2">لا. التحديث ينصّب فوق النسخة القديمة وكل شي يبقى: المفضلة والقوائم والأغاني المنزّلة.</p></details>
+        <details class="reveal"><summary data-i18n="q3">شلون أزامن الجوال وية الكمبيوتر؟</summary><p data-i18n="a3">بالكمبيوتر: الإعدادات ← Sync. بالجوال: الإعدادات ← مزامنة مع الكمبيوتر، واكتب الرقم. لازم الجهازين على نفس الواي فاي.</p></details>
+        <details class="reveal"><summary data-i18n="q4">ليش ويندوز يطلع تحذير؟</summary><p data-i18n="a4">لأن البرنامج ما موقّع بشهادة مدفوعة. هو آمن؛ اضغط More info ثم Run anyway.</p></details>
+        <details class="reveal"><summary data-i18n="q5">متى تنزل نسخة الآيفون؟</summary><p data-i18n="a5">نشتغل عليها. تابع هالصفحة وراح تنزل هنا أول ما تجهز.</p></details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="wrap cta reveal">
+      <img src="img/icon.png" alt="" width="72" height="72">
+      <h2 data-i18n="cta.title">جاهز تسمع؟</h2>
+      <a class="btn btn-lg" href="#download" data-i18n="cta.btn">حمّل Pulse مجاناً</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot-inner">
+      <div class="brand"><img src="img/icon.png" alt="" width="28" height="28"><span>Pulse</span></div>
+      <p data-i18n="foot.text">مشغّل موسيقى للجوال والتلفاز والكمبيوتر.</p>
+      <a href="https://github.com/SYQD1/pulse" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

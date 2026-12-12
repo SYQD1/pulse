@@ -3,6 +3,8 @@
 <div dir="rtl">
 
 <p align="center">
+  <a href="https://pulse-player-dev.pages.dev"><b>🌐 موقع Pulse</b></a>
+  &nbsp;·&nbsp;
   <a href="../../releases/latest"><b>⬇️ تحميل آخر نسخة</b></a>
   &nbsp;·&nbsp; أندرويد &nbsp;·&nbsp; أندرويد 7 &nbsp;·&nbsp; Android TV &nbsp;·&nbsp; ويندوز
 </p>
