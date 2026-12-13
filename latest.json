@@ -16,11 +16,11 @@
     }
   },
   "desktop": {
-    "version": "1.7.2",
-    "tag": "v1.7.2-pc",
-    "file": "Pulse-Setup-1.7.2.exe",
-    "sha256": "fb7de90097622365a52cc63f2c947d139a36c7b7a46d39ed2401d6b041f97e50",
-    "notes": "Updating no longer brings back the welcome screen.",
-    "date": "2026-12-13T21:19:34Z"
+    "version": "1.7.3",
+    "tag": "v1.7.3-pc",
+    "file": "Pulse-Setup-1.7.3.exe",
+    "sha256": "040756dd722505ecf9b10e6c16f8dcd1f85dae63b5759fdaf8ac4b5f839a3763",
+    "notes": "New updates now pop up by themselves a few seconds after you open Pulse.",
+    "date": "2026-12-13T21:28:53Z"
   }
 }
