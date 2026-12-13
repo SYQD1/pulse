@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 20,
-    "versionName": "1.10.0",
-    "tag": "v1.10.0",
-    "notes": "قوائم مشتركة وية أصدقائك: الكل يضيف ويشيل، والتعديلات توصل للكل.",
+    "versionCode": 21,
+    "versionName": "1.11.0",
+    "tag": "v1.11.0",
+    "notes": "ترتيب الأغاني، سحب للتحديث، السجل مثل اليوتيوب، وشريط يبين شنو يشتغل على الكمبيوتر.",
     "files": {
-      "standard": "Pulse-1.10.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.10.0.apk",
-      "tv": "Pulse-TV-1.10.0.apk"
+      "standard": "Pulse-1.11.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.11.0.apk",
+      "tv": "Pulse-TV-1.11.0.apk"
     },
     "sha256": {
-      "standard": "c8e99a273f0f7600c5cc37e98c7c1da35fe7a78c3111322d77cafae8a82a981e",
-      "oldPhone": "0c9ab356a14c3d939d59b6c5eb7fad5b5e9c6b3fad62a9d9868813d7ecff7591",
-      "tv": "927a2133f603a21025a682af1677111f038bf024b5e8445c42353a03a50552cd"
+      "standard": "74b59a2874115c160ba49f058fcc762aa81b068e4040d6feed4b72ec8f496a1a",
+      "oldPhone": "c3d39ad3211b7cb74784196f4413ae11566d65539a3c74f6569989f3d00a6a3a",
+      "tv": "640f057e5d76bd57d23a15d38086f170bd1183802eb5a60302be50b8eb72d228"
     }
   },
   "desktop": {
-    "version": "1.6.0",
-    "tag": "v1.10.0",
-    "file": "Pulse-Setup-1.6.0.exe",
-    "sha256": "ec50879d5bf261abd41981125cdae4a223dafe8ecc86b20b9017b52eda6c673d",
-    "notes": "Shared playlists with friends: everyone with the invite code can add and remove songs.",
-    "date": "2026-12-13T20:10:00Z"
+    "version": "1.7.0",
+    "tag": "v1.11.0",
+    "file": "Pulse-Setup-1.7.0.exe",
+    "sha256": "2d7996c727816fd2ee79899e5582fbd0145db0a6af4904722ded922dc1a2e81d",
+    "notes": "Playing-on bar, reorder songs, refresh with F5, YouTube-style history, cast button.",
+    "date": "2026-12-13T21:00:00Z"
   }
 }
