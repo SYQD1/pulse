@@ -16,11 +16,11 @@
     }
   },
   "desktop": {
-    "version": "1.7.1",
-    "tag": "v1.7.1-pc",
-    "file": "Pulse-Setup-1.7.1.exe",
-    "sha256": "82eee7b2c87091a390ec2b8cd3540eb5cf81c12614896b28fa6e9fed216cc677",
-    "notes": "About page matches Pulse (old support card removed, gold banner); update window shows properly.",
-    "date": "2026-12-13T21:09:49Z"
+    "version": "1.7.2",
+    "tag": "v1.7.2-pc",
+    "file": "Pulse-Setup-1.7.2.exe",
+    "sha256": "fb7de90097622365a52cc63f2c947d139a36c7b7a46d39ed2401d6b041f97e50",
+    "notes": "Updating no longer brings back the welcome screen.",
+    "date": "2026-12-13T21:19:34Z"
   }
 }
