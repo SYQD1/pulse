@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulse — دعوة لقائمة مشتركة</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0c0c0f">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .join { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; padding: 30px 16px; }
+    .join-card { width: 100%; max-width: 520px; overflow-wrap: anywhere; text-align: center; padding: 36px 28px; border-radius: 28px; background: var(--bg2); border: 1px solid rgba(245,158,11,.3); box-shadow: 0 40px 90px rgba(0,0,0,.5); animation: pop .5s cubic-bezier(.22,1.2,.36,1); }
+    @keyframes pop { from { transform: scale(.9); opacity: 0; } to { transform: none; opacity: 1; } }
+    .join-card img { margin: 0 auto 18px; border-radius: 22px; box-shadow: 0 0 40px rgba(245,158,11,.35); animation: float 5s ease-in-out infinite; }
+    .join-card h1 { font-size: clamp(26px, 5vw, 34px); margin: 0 0 8px; }
+    .code { margin: 22px auto 6px; font: 800 clamp(30px, 8vw, 42px)/1 "Inter", sans-serif; letter-spacing: 3px; direction: ltr; white-space: nowrap; }
+    .steps-mini { text-align: start; color: var(--muted); margin: 20px 0 24px; display: grid; gap: 10px; font-size: 15px; }
+    .steps-mini b { color: var(--gold2); }
+    .row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .lang-fixed { position: fixed; top: 16px; inset-inline-end: 16px; }
+  </style>
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <button class="lang lang-fixed" id="langBtn" type="button">EN</button>
+  <main class="join">
+    <div class="join-card">
+      <img src="img/icon.png" alt="Pulse" width="88" height="88">
+      <h1 data-t="title">صاحبك دعاك لقائمة مشتركة</h1>
+      <p class="lead" style="margin:0 auto" data-t="lead">بـ Pulse، تگدرون انتم الاثنين تضيفون وتشيلون أغاني من نفس القائمة.</p>
+      <div class="code gold" id="code">—</div>
+      <button class="btn btn-ghost btn-sm" id="copyBtn" type="button" data-t="copy">انسخ الرمز</button>
+      <div class="steps-mini">
+        <div data-t="s1">1. افتح Pulse (على الجوال يكفي تضغط الرابط وتختار Pulse).</div>
+        <div data-t="s2">2. المكتبة ← القوائم ← <b>انضم لقائمة مشتركة</b> (بالكمبيوتر: + ← Import ← Join a shared playlist).</div>
+        <div data-t="s3">3. اكتب الرمز اللي فوق، وخلص.</div>
+      </div>
+      <div class="row">
+        <a class="btn" href="index.html#download" data-t="get">ما عندي Pulse — حمّله</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    (() => {
+      const raw = new URLSearchParams(location.search).get('c') || '';
+      const c = raw.toUpperCase().replace(/[^A-Z0-9]/g, '');
+      const code = c.length === 10 ? c.slice(0, 5) + '-' + c.slice(5) : '';
+      document.getElementById('code').textContent = code || '—';
+      const EN = {
+        title: 'A friend invited you to a shared playlist',
+        lead: 'With Pulse, you can both add and remove songs in the same playlist.',
+        copy: 'Copy code', copied: 'Copied',
+        s1: '1. Open Pulse (on a phone, tap the link and pick Pulse).',
+        s2: '2. Library → Playlists → Join a shared playlist (on PC: + → Import → Join a shared playlist).',
+        s3: '3. Type the code above. Done.',
+        get: "I don't have Pulse — download it",
+        doc: 'Pulse — Shared playlist invite',
+      };
+      const AR = { copied: 'تم النسخ', doc: document.title };
+      document.querySelectorAll('[data-t]').forEach(el => { AR[el.dataset.t] = el.innerHTML; });
+      let lang = (navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'en';
+      const apply = () => {
+        document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        const d = lang === 'ar' ? AR : EN;
+        document.querySelectorAll('[data-t]').forEach(el => { el.innerHTML = d[el.dataset.t]; });
+        document.title = d.doc;
+        document.getElementById('langBtn').textContent = lang === 'ar' ? 'EN' : 'ع';
+      };
+      document.getElementById('langBtn').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; apply(); };
+      document.getElementById('copyBtn').onclick = async (e) => {
+        if (!code) return;
+        try { await navigator.clipboard.writeText(code); e.target.textContent = (lang === 'ar' ? AR : EN).copied + ' ✓'; } catch (_) {}
+      };
+      apply();
+    })();
+  </script>
+</body>
+</html>

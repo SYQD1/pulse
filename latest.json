@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 19,
-    "versionName": "1.9.0",
-    "tag": "v1.9.0",
-    "notes": "ربط ومزامنة تلقائية وية الكمبيوتر والتلفاز، تحكم عن بعد، وويدجت للشاشة الرئيسية.",
+    "versionCode": 20,
+    "versionName": "1.10.0",
+    "tag": "v1.10.0",
+    "notes": "قوائم مشتركة وية أصدقائك: الكل يضيف ويشيل، والتعديلات توصل للكل.",
     "files": {
-      "standard": "Pulse-1.9.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.9.0.apk",
-      "tv": "Pulse-TV-1.9.0.apk"
+      "standard": "Pulse-1.10.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.10.0.apk",
+      "tv": "Pulse-TV-1.10.0.apk"
     },
     "sha256": {
-      "standard": "cc22a18118f970a8f83665601888a3feae05d1a45700609e956dd139163eb9a1",
-      "oldPhone": "d2b9eb450412a5cb6bcd8b3c39f69eabe6090bc57b199d9e5608becaade2b7c9",
-      "tv": "83db38de13b42e154263dd950cfd27395cb105a218bdbd821701e7bc76de4b72"
+      "standard": "c8e99a273f0f7600c5cc37e98c7c1da35fe7a78c3111322d77cafae8a82a981e",
+      "oldPhone": "0c9ab356a14c3d939d59b6c5eb7fad5b5e9c6b3fad62a9d9868813d7ecff7591",
+      "tv": "927a2133f603a21025a682af1677111f038bf024b5e8445c42353a03a50552cd"
     }
   },
   "desktop": {
-    "version": "1.5.0",
-    "tag": "v1.9.0",
-    "file": "Pulse-Setup-1.5.0.exe",
-    "sha256": "db9e8586b33a526c531e8b66551b327ec16ecdd48236f38dc0c7272f51988b98",
-    "notes": "Pair your phone or TV once and it syncs by itself; control Pulse from your phone.",
-    "date": "2026-12-13T19:15:00Z"
+    "version": "1.6.0",
+    "tag": "v1.10.0",
+    "file": "Pulse-Setup-1.6.0.exe",
+    "sha256": "ec50879d5bf261abd41981125cdae4a223dafe8ecc86b20b9017b52eda6c673d",
+    "notes": "Shared playlists with friends: everyone with the invite code can add and remove songs.",
+    "date": "2026-12-13T20:10:00Z"
   }
 }
