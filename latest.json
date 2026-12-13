@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 18,
-    "versionName": "1.8.1",
-    "tag": "v1.8.1",
-    "notes": "شريط تحديث جديد بأعلى التطبيق، وتحسينات.",
+    "versionCode": 19,
+    "versionName": "1.9.0",
+    "tag": "v1.9.0",
+    "notes": "ربط ومزامنة تلقائية وية الكمبيوتر والتلفاز، تحكم عن بعد، وويدجت للشاشة الرئيسية.",
     "files": {
-      "standard": "Pulse-1.8.1.apk",
-      "oldPhone": "Pulse-Old-Phone-1.8.1.apk",
-      "tv": "Pulse-TV-1.8.1.apk"
+      "standard": "Pulse-1.9.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.9.0.apk",
+      "tv": "Pulse-TV-1.9.0.apk"
     },
     "sha256": {
-      "standard": "4b5fd3f91a2a4ca94367da28ac7176fb5771cdd43b3f8b9ef0ca7a53557e233e",
-      "oldPhone": "08c9592b49b27698c24078ece816ee313860d0acdd4a8d3ff99bef157e319be3",
-      "tv": "b15f3e2b10056dc6e6b978a0191e0974b054a0471283caeb40ed2c5e7c2e0c01"
+      "standard": "cc22a18118f970a8f83665601888a3feae05d1a45700609e956dd139163eb9a1",
+      "oldPhone": "d2b9eb450412a5cb6bcd8b3c39f69eabe6090bc57b199d9e5608becaade2b7c9",
+      "tv": "83db38de13b42e154263dd950cfd27395cb105a218bdbd821701e7bc76de4b72"
     }
   },
   "desktop": {
-    "version": "1.4.0",
-    "tag": "v1.4.0-pc",
-    "file": "Pulse-Setup-1.4.0.exe",
-    "sha256": "60c82a764a7700f47d91e483867d29750411f73bee1ece6e6e0062a43f525474",
-    "notes": "New animated setup, the Pulse logo everywhere, ready-made avatars, direct YouTube / Spotify song links, and no account linking.",
-    "date": "2026-12-12T22:30:00Z"
+    "version": "1.5.0",
+    "tag": "v1.9.0",
+    "file": "Pulse-Setup-1.5.0.exe",
+    "sha256": "db9e8586b33a526c531e8b66551b327ec16ecdd48236f38dc0c7272f51988b98",
+    "notes": "Pair your phone or TV once and it syncs by itself; control Pulse from your phone.",
+    "date": "2026-12-13T19:15:00Z"
   }
 }
