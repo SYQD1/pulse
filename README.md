@@ -40,6 +40,11 @@
     <td align="center"><img src="screenshots/liked.png" width="240"><br><sub>الأغاني المفضلة</sub></td>
     <td align="center"><img src="screenshots/settings.png" width="240"><br><sub>الإعدادات</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="screenshots/history.png" width="240"><br><sub>السجل (الأحدث فوق، حسب اليوم)</sub></td>
+    <td align="center"><img src="screenshots/playing-elsewhere.png" width="240"><br><sub>شريط «يشتغل على» الكمبيوتر</sub></td>
+    <td align="center"><img src="screenshots/reorder-liked.png" width="240"><br><sub>ترتيب الأغاني بالسحب</sub></td>
+  </tr>
 </table>
 
 <sub>الأغاني والأغلفة بالصور أمثلة للعرض بس.</sub>
