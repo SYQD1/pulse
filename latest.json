@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 23,
-    "versionName": "1.11.2",
-    "tag": "v1.11.2",
-    "notes": "إعدادات جديدة: قائمة مرتبة بمجموعات، ورقم النسخة وحالة التحديث فوك.",
+    "versionCode": 24,
+    "versionName": "1.12.0",
+    "tag": "v1.12.0",
+    "notes": "اسمعوا سوية: نفس الأغنية بنفس اللحظة وية أصدقائك، كل واحد على جهازه.",
     "files": {
-      "standard": "Pulse-1.11.2.apk",
-      "oldPhone": "Pulse-Old-Phone-1.11.2.apk",
-      "tv": "Pulse-TV-1.11.2.apk"
+      "standard": "Pulse-1.12.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.12.0.apk",
+      "tv": "Pulse-TV-1.12.0.apk"
     },
     "sha256": {
-      "standard": "d86dbcce13b2823b172f115ad1f3b3d508bbd6e05de5bced9987d5a598991fb8",
-      "oldPhone": "74ab7f552b34ce440f3af86ef7099335f4d7981eb242fe7bd153aac281805269",
-      "tv": "854b061a7fea5ed2449566f2e9a62786da30b2203b2bb28f934bd1479cefa137"
+      "standard": "ddd240e24d372a5ac65b13802ff1f7c42567f28f04e41592249d3608e7f4df3d",
+      "oldPhone": "1c9a97a911c4ddc4962d5e482daa00d80ef33e33fcc8d4d29f612dd93db743de",
+      "tv": "35e2d40f03d98294acdf3701e78c0d13333395d406ebc99f71ff161f392bf82a"
     }
   },
   "desktop": {
-    "version": "1.7.3",
-    "tag": "v1.7.3-pc",
-    "file": "Pulse-Setup-1.7.3.exe",
-    "sha256": "040756dd722505ecf9b10e6c16f8dcd1f85dae63b5759fdaf8ac4b5f839a3763",
-    "notes": "New updates now pop up by themselves a few seconds after you open Pulse.",
-    "date": "2026-12-13T21:28:53Z"
+    "version": "1.8.0",
+    "tag": "v1.12.0",
+    "file": "Pulse-Setup-1.8.0.exe",
+    "sha256": "3a0111fc072c6e58db7b4e3941211867f2b5e6fa9df033b01c3c91ea8912dcd2",
+    "notes": "Listen together: the same song at the same moment with friends, each on their own device.",
+    "date": "2026-12-14T21:55:45Z"
   }
 }
