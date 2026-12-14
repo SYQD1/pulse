@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 24,
-    "versionName": "1.12.0",
-    "tag": "v1.12.0",
-    "notes": "اسمعوا سوية: نفس الأغنية بنفس اللحظة وية أصدقائك، كل واحد على جهازه.",
+    "versionCode": 25,
+    "versionName": "1.12.1",
+    "tag": "v1.12.1",
+    "notes": "«اسمعوا سوية» صارت أثبت: كل جهاز يشغّل دائماً نفس أغنية الجلسة.",
     "files": {
-      "standard": "Pulse-1.12.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.12.0.apk",
-      "tv": "Pulse-TV-1.12.0.apk"
+      "standard": "Pulse-1.12.1.apk",
+      "oldPhone": "Pulse-Old-Phone-1.12.1.apk",
+      "tv": "Pulse-TV-1.12.1.apk"
     },
     "sha256": {
-      "standard": "ddd240e24d372a5ac65b13802ff1f7c42567f28f04e41592249d3608e7f4df3d",
-      "oldPhone": "1c9a97a911c4ddc4962d5e482daa00d80ef33e33fcc8d4d29f612dd93db743de",
-      "tv": "35e2d40f03d98294acdf3701e78c0d13333395d406ebc99f71ff161f392bf82a"
+      "standard": "dd8360250a2ad5335a9bbc42042e7f9c97a2c75d5ee856cc7136e5c8204283f9",
+      "oldPhone": "032d88fba52a4ec4338196b8c6e89917e243f33fc1189046076f89274acfcfe9",
+      "tv": "6ef598b2b471cd69022ddef24d7bdb83d89de695cf5ffe7a509a709efb523d55"
     }
   },
   "desktop": {
-    "version": "1.8.0",
-    "tag": "v1.12.0",
-    "file": "Pulse-Setup-1.8.0.exe",
-    "sha256": "3a0111fc072c6e58db7b4e3941211867f2b5e6fa9df033b01c3c91ea8912dcd2",
-    "notes": "Listen together: the same song at the same moment with friends, each on their own device.",
-    "date": "2026-12-14T21:55:45Z"
+    "version": "1.8.1",
+    "tag": "v1.12.1",
+    "file": "Pulse-Setup-1.8.1.exe",
+    "sha256": "f3eb42093bd5f5ae98b05b9eef5dfb80dbc6e359bfd07b1ad78d55a6e9109f16",
+    "notes": "Listen together is steadier: every device always plays the session song.",
+    "date": "2026-12-14T22:45:35Z"
   }
 }
