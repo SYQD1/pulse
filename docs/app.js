@@ -11,12 +11,13 @@
 
   // ---------------------------------------------------------------- language
   const EN = {
-    'nav.features': 'Features', 'nav.devices': 'Devices', 'nav.download': 'Download',
+    'nav.features': 'Features', 'nav.screens': 'The app', 'nav.download': 'Download', 'nav.sound': 'Sound',
     'hero.badge': 'Free · No ads · No account',
-    'hero.title1': 'Your music,', 'hero.title2': 'on every screen',
+    'hero.title1': 'Your music,', 'hero.title2': 'every screen.',
     'hero.lead': 'Search any song and play it instantly, download it for offline listening, and keep your library with you on your phone, TV and PC.',
     'hero.cta': 'Download Pulse', 'hero.all': 'All versions', 'hero.scroll': 'Scroll',
-    'feat.eyebrow': 'Sound', 'feat.title': 'Everything you need to listen',
+    'hero.sound': 'Turn the sound on and watch the ring dance',
+    'feat.eyebrow': 'Sound', 'feat.title': 'Everything you need to listen', 'feat.sub': 'Simple on the outside, powerful inside.',
     'f1.t': 'Fast search', 'f1.d': 'Any song or artist, playing within seconds.',
     'f2.t': 'Offline', 'f2.d': 'Download a song or a whole playlist and listen anywhere.',
     'f3.t': 'Shared playlists', 'f3.d': 'Make a playlist with friends. Everyone adds, everyone sees it.',
@@ -27,8 +28,16 @@
     'dev.sub': 'Pair your phone with your PC or TV once, and everything syncs by itself on Wi-Fi.',
     'dev.phone': 'Phone', 'dev.phoneD': 'Android 7 and newer', 'dev.pc': 'Computer', 'dev.pcD': 'Windows 10 & 11', 'dev.tv': 'TV', 'dev.tvD': 'Android TV, with the remote',
     'dev.c1': '“Playing on” bar for the other device', 'dev.c2': 'Control your PC from your phone', 'dev.c3': 'Cast to the TV', 'dev.c4': 'Automatic updates',
-    'scr.eyebrow': 'The app', 'scr.title': 'Simple, fast and beautiful',
-    'scr.home': 'Home', 'scr.np': 'Now playing', 'scr.lists': 'Playlists', 'scr.settings': 'Settings', 'scr.search': 'Search',
+    'scr.eyebrow': 'The app', 'scr.title': 'See it for yourself', 'scr.phone': 'Phone', 'scr.pc': 'Computer',
+    'scr.home': 'Home', 'scr.homeD': 'Your liked songs, playlists and what you played last.',
+    'scr.np': 'Now playing', 'scr.npD': 'Big artwork, lyrics and the queue, one swipe away.',
+    'scr.search': 'Search', 'scr.searchD': 'Songs, artists and albums as you type.',
+    'scr.lists': 'Library', 'scr.listsD': 'Playlists, shared playlists and downloads.',
+    'scr.history': 'History', 'scr.historyD': 'Newest first, grouped by day — like YouTube.',
+    'scr.elsewhere': 'Playing on your PC', 'scr.elsewhereD': 'See and pause what your computer is playing.',
+    'scr.settings': 'Settings', 'scr.settingsD': 'Clean, grouped and simple.',
+    'scr.pcLiked': 'Liked songs on Windows', 'scr.pcLikedD': 'Your library, big screen.',
+    'scr.pcPlaylist': 'Playlists', 'scr.pcPlaylistD': 'Reorder, share and cast from the player bar.',
     'scr.note': 'Songs and covers in the screenshots are examples only.',
     'dl.eyebrow': 'Download', 'dl.title': 'Pick your device',
     'dl.sub': 'Direct download of the latest version. Already have Pulse? Install over it and your library stays.',
@@ -50,11 +59,21 @@
     'foot.text': 'A music player for your phone, TV and PC.', 'foot.classic': 'Classic design',
     'meta.version': 'Version',
     'smart.pc': 'Download for Windows', 'smart.android': 'Download for Android', 'smart.old': 'Download for Android 7', 'smart.ios': 'iPhone version coming soon',
-    'title': 'Pulse — Your music, on every screen',
+    'title': 'Pulse — Sound you can see',
   };
   const AR = { 'dl.rec': 'لجهازك', 'meta.version': 'النسخة',
+    'scr.home': 'الرئيسية', 'scr.np': 'شاشة التشغيل', 'scr.search': 'البحث', 'scr.lists': 'المكتبة', 'scr.settings': 'الإعدادات',
+    'scr.homeD': 'أغانيك المفضلة وقوائمك وآخر شي سمعته.',
+    'scr.npD': 'غلاف كبير، كلمات، وقائمة الانتظار بسحبة.',
+    'scr.searchD': 'أغاني وفنانين وألبومات وانت تكتب.',
+    'scr.listsD': 'قوائمك والقوائم المشتركة والمحمّلة.',
+    'scr.history': 'السجل', 'scr.historyD': 'الأحدث فوق، ومقسوم حسب اليوم، مثل اليوتيوب.',
+    'scr.elsewhere': 'يشتغل على الكمبيوتر', 'scr.elsewhereD': 'شوف شنو يشتغل على حاسبتك ووقّفه من الجوال.',
+    'scr.settingsD': 'مرتبة بمجموعات، وبسيطة.',
+    'scr.pcLiked': 'المفضلة على ويندوز', 'scr.pcLikedD': 'مكتبتك على الشاشة الكبيرة.',
+    'scr.pcPlaylist': 'القوائم', 'scr.pcPlaylistD': 'رتّب، شارك، وابث من شريط التشغيل.',
     'smart.pc': 'حمّل للويندوز', 'smart.android': 'حمّل للأندرويد', 'smart.old': 'حمّل لأندرويد 7', 'smart.ios': 'نسخة الآيفون قريباً',
-    'title': 'Pulse — موسيقاك بكل شاشة' };
+    'title': 'Pulse — صوت تشوفه' };
   // Arabic text lives in the HTML; remember it so switching back restores it.
   document.querySelectorAll('[data-i18n]').forEach(el => { if (!(el.dataset.i18n in AR)) AR[el.dataset.i18n] = el.textContent; });
 
@@ -145,6 +164,7 @@
   for (let i = 0; i < BARS; i++) {
     const b = document.createElement('i');
     b.style.transform = `rotate(${(360 / BARS) * i}deg)`;
+    b.style.setProperty('--c', `hsl(${190 + (i / BARS) * 140} 95% 72%)`);
     ring.appendChild(b);
   }
   const bars = [...ring.children];
@@ -228,5 +248,97 @@
   const startTab = device === 'pc' ? 'pc' : device === 'tv' ? 'tv' : 'phone';
   document.querySelector(`.tab[data-tab="${startTab}"]`)?.click();
 
+  // ---------------------------------------------------------------- showcase
+  const stage = document.getElementById('stage');
+  const slides = [...document.querySelectorAll('.phone-slide')];
+  const shots = [...document.querySelectorAll('.screen img')];
+  const dotsEl = document.getElementById('dots');
+  const capTitle = document.getElementById('capTitle'), capText = document.getElementById('capText');
+  let mode = 'phone', idx = 0, autoTimer = null;
+  const count = () => (mode === 'phone' ? slides.length : shots.length);
+  function caption() {
+    const key = mode === 'phone' ? slides[idx].dataset.cap : shots[idx].dataset.cap;
+    capTitle.textContent = tr(key);
+    capText.textContent = tr(key + 'D');
+  }
+  function layout() {
+    const rtl = document.documentElement.dir === 'rtl';
+    const narrow = innerWidth < 640;
+    slides.forEach((s, i) => {
+      let d = i - idx; const n = slides.length;
+      if (d > n / 2) d -= n; if (d < -n / 2) d += n;
+      const dir = rtl ? -1 : 1, a = Math.abs(d);
+      const x = d * (narrow ? 62 : 78) * dir, z = -a * (narrow ? 160 : 220), ry = -d * dir * (narrow ? 28 : 34);
+      s.style.transform = `translate(-50%, -50%) translateX(${x}%) translateZ(${z}px) rotateY(${ry}deg)`;
+      s.style.opacity = a > (narrow ? 1 : 2) ? 0 : 1 - a * 0.28;
+      s.style.filter = a ? `brightness(${1 - a * 0.25}) saturate(${1 - a * 0.2})` : 'none';
+      s.style.zIndex = String(20 - a);
+      s.classList.toggle('center', a === 0);
+      s.style.pointerEvents = a > 1 ? 'none' : 'auto';
+    });
+    shots.forEach((im, i) => im.classList.toggle('on', i === idx));
+    dotsEl.innerHTML = '';
+    for (let i = 0; i < count(); i++) {
+      const dot = document.createElement('i');
+      if (i === idx) dot.className = 'on';
+      dot.addEventListener('click', () => go(i, true));
+      dotsEl.appendChild(dot);
+    }
+    caption();
+  }
+  function go(i, user) {
+    idx = (i + count()) % count();
+    layout();
+    if (user) restartAuto();
+  }
+  function restartAuto() {
+    clearInterval(autoTimer);
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) autoTimer = setInterval(() => go(idx + 1), 4200);
+  }
+  const rtlStep = () => (document.documentElement.dir === 'rtl' ? -1 : 1);
+  document.getElementById('nextBtn').addEventListener('click', () => go(idx + rtlStep() * (document.documentElement.dir === 'rtl' ? -1 : 1), true));
+  document.getElementById('prevBtn').addEventListener('click', () => go(idx - 1, true));
+  slides.forEach((s, i) => s.addEventListener('click', () => { if (i !== idx) go(i, true); }));
+  // drag / swipe
+  const car = document.getElementById('carousel');
+  let x0 = null;
+  car.addEventListener('pointerdown', (e) => { x0 = e.clientX; });
+  addEventListener('pointerup', (e) => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) go(idx + (dx < 0 ? 1 : -1) * rtlStep(), true);
+  });
+  car.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') go(idx + rtlStep(), true);
+    if (e.key === 'ArrowLeft') go(idx - rtlStep(), true);
+  });
+  stage.addEventListener('mouseenter', () => clearInterval(autoTimer));
+  stage.addEventListener('mouseleave', restartAuto);
+  // phone / computer switch
+  const sws = [...document.querySelectorAll('.sw')], pill = document.querySelector('.sw-pill');
+  function placePill() {
+    const a = document.querySelector('.sw.active'), box = a.parentElement.getBoundingClientRect(), r = a.getBoundingClientRect();
+    pill.style.left = (r.left - box.left) + 'px'; pill.style.width = r.width + 'px';
+  }
+  sws.forEach(b => b.addEventListener('click', () => {
+    sws.forEach(x => x.classList.toggle('active', x === b));
+    mode = b.dataset.mode; stage.dataset.mode = mode; idx = 0;
+    placePill(); layout(); restartAuto();
+  }));
+  addEventListener('resize', () => { placePill(); layout(); });
+  window.addEventListener('pulse:lang', () => { layout(); requestAnimationFrame(placePill); });
+  window.addEventListener('pulse:ready', placePill);
+  layout(); restartAuto();
+
+  // ---------------------------------------------------------------- sound (scene.js plays it)
+  const soundBtn = document.getElementById('soundBtn');
+  function setSound(on) {
+    soundBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    window.dispatchEvent(new CustomEvent('pulse:sound', { detail: on }));
+  }
+  soundBtn.addEventListener('click', () => setSound(soundBtn.getAttribute('aria-pressed') !== 'true'));
+  document.getElementById('soundHint').addEventListener('click', () => setSound(true));
+
   applyLang();
+  requestAnimationFrame(placePill);
 })();

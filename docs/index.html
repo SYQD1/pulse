@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Pulse — موسيقاك بكل مكان</title>
+  <title>Pulse — صوت تشوفه</title>
   <meta name="description" content="Pulse: free music player for Android, Android TV and Windows. Fast search, offline downloads, shared playlists, phone ↔ PC sync and automatic updates.">
-  <meta name="theme-color" content="#060607">
+  <meta name="theme-color" content="#020304">
   <meta property="og:title" content="Pulse">
-  <meta property="og:description" content="Your music, on every screen.">
+  <meta property="og:description" content="Sound you can see. Your music on every screen.">
   <meta property="og:image" content="img/icon.png">
   <link rel="icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,11 +17,36 @@
   <link rel="modulepreload" href="vendor/three.module.min.js">
 </head>
 <body class="loading">
-  <!-- Loader: a ring of gold bars fills up while the 3D scene loads -->
+  <!-- Line icons used across the page -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cf0ff"/><stop offset=".5" stop-color="#a99bff"/><stop offset="1" stop-color="#ffb2e6"/></linearGradient>
+    </defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5"/><path d="M5 19.5h14"/></symbol>
+    <symbol id="i-shared" viewBox="0 0 24 24"><circle cx="8.5" cy="9" r="3"/><circle cx="16.5" cy="10" r="2.5"/><path d="M3.5 19c.6-3 2.6-4.6 5-4.6s4.4 1.6 5 4.6M14.5 15.3c.6-.2 1.3-.3 2-.3 2 0 3.6 1.3 4 4"/></symbol>
+    <symbol id="i-lyrics" viewBox="0 0 24 24"><path d="M4 6h11M4 10.5h8M4 15h6"/><path d="M15.5 18.5a2 2 0 1 1-1.9-2c.7 0 1.4.4 1.9.9V8.5l4 1.2"/></symbol>
+    <symbol id="i-import" viewBox="0 0 24 24"><path d="M10 14 20 4M14 4h6v6"/><path d="M19 13.5V19a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5.5"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4.5v4h4M12 8v4.3l3 1.8"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></symbol>
+    <symbol id="i-pc" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M1.5 19.5h21M9.5 19.5l.5-3.5h4l.5 3.5"/></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="12.5" rx="1.6"/><path d="M8 20.5h8M12 17v3.5"/></symbol>
+    <symbol id="i-cast" viewBox="0 0 24 24"><path d="M3 9V6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5H14"/><path d="M3 13a6 6 0 0 1 6 6M3 16.5A2.5 2.5 0 0 1 5.5 19M3 19h.01"/></symbol>
+    <symbol id="i-remote" viewBox="0 0 24 24"><rect x="7.5" y="2.5" width="9" height="19" rx="4.5"/><circle cx="12" cy="8" r="1.8"/><path d="M10.5 13h3M10.5 16h3"/></symbol>
+    <symbol id="i-bar" viewBox="0 0 24 24"><rect x="3" y="14" width="18" height="6" rx="3"/><path d="M6.5 17h6M17 16v2M18.5 16v2"/><path d="M8 10V4M12 10V6M16 10V3"/></symbol>
+    <symbol id="i-update" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4.5h-4.5"/><path d="m9 12.5 2 2 4-4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3.5v12m0 0 5-5m-5 5-5-5M5 20.5h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5M8 6v12M12 9v6M16 4v16M20 8.5v7"/></symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3.5 5.6 10.5 4.6v6.9h-7zM11.5 4.5 20.5 3.2v8.3h-9zM3.5 12.5h7v6.9l-7-1zM11.5 12.5h9v8.3l-9-1.3z"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path d="M16 12.8c0-2.2 1.8-3.2 1.9-3.3a4.1 4.1 0 0 0-3.2-1.7c-1.4-.1-2.6.8-3.3.8-.7 0-1.7-.8-2.8-.8A4.2 4.2 0 0 0 5 10c-1.5 2.6-.4 6.5 1.1 8.6.7 1.1 1.6 2.2 2.7 2.2s1.5-.7 2.8-.7 1.7.7 2.8.7c1.2 0 1.9-1.1 2.6-2.2a9 9 0 0 0 1.2-2.4 3.7 3.7 0 0 1-2.2-3.4zM13.9 6.5a3.8 3.8 0 0 0 .9-2.8 3.9 3.9 0 0 0-2.5 1.3 3.6 3.6 0 0 0-.9 2.7 3.2 3.2 0 0 0 2.5-1.2z"/></symbol>
+  </svg>
+
+  <!-- Loader -->
   <div id="loader" aria-hidden="true">
     <div class="ring" id="ring"></div>
     <div class="count"><span id="count">000</span></div>
-    <div class="loader-name">PULSE</div>
+    <div class="loader-name">PULSE · SOUND YOU CAN SEE</div>
   </div>
 
   <canvas id="gl" aria-hidden="true"></canvas>
@@ -29,19 +54,22 @@
   <div class="vignette" aria-hidden="true"></div>
   <div class="grain" aria-hidden="true"></div>
 
-  <!-- Navigation: one small pill -->
   <header class="nav" id="nav">
     <a href="#top" class="brand" aria-label="Pulse">
-      <img src="img/icon.png" alt="" width="28" height="28">
+      <img src="img/icon.png" alt="" width="26" height="26">
       <span>Pulse</span>
     </a>
     <nav class="links" id="links">
       <a href="#features" data-i18n="nav.features">المميزات</a>
       <span class="sep"></span>
-      <a href="#devices" data-i18n="nav.devices">الأجهزة</a>
+      <a href="#screens" data-i18n="nav.screens">التطبيق</a>
       <span class="sep"></span>
       <a href="#download" data-i18n="nav.download">التحميل</a>
     </nav>
+    <button class="sound" id="soundBtn" type="button" aria-pressed="false" aria-label="Sound">
+      <span class="eq"><i></i><i></i><i></i><i></i></span>
+      <span class="sound-label" data-i18n="nav.sound">صوت</span>
+    </button>
     <button class="lang" id="langBtn" type="button" aria-label="Language">EN</button>
   </header>
 
@@ -53,35 +81,37 @@
     <section class="hero panel" data-scene="0">
       <p class="kicker reveal"><span class="dot"></span><span data-i18n="hero.badge">مجاني · بدون إعلانات · بدون حساب</span></p>
       <h1 class="reveal" style="--d:.1s">
-        <span class="line" data-i18n="hero.title1">موسيقاك</span>
-        <span class="line gold" data-i18n="hero.title2">بكل شاشة</span>
+        <span class="line" data-i18n="hero.title1">موسيقاك،</span>
+        <span class="line spectrum" data-i18n="hero.title2">بكل شاشة.</span>
       </h1>
       <p class="lead reveal" style="--d:.2s" data-i18n="hero.lead">ابحث عن أي أغنية وشغّلها فوراً، نزّلها وسمعها بدون إنترنت، وخلّي مكتبتك وياك على الجوال والتلفاز والكمبيوتر.</p>
       <div class="cta reveal" style="--d:.3s">
-        <a class="btn" id="smartBtn" href="#download">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>
+        <a class="btn primary" id="smartBtn" href="#download">
+          <svg class="ic"><use href="#i-down"/></svg>
           <span id="smartLabel" data-i18n="hero.cta">حمّل Pulse</span>
         </a>
-        <a class="btn ghost" href="#download" data-i18n="hero.all">كل النسخ</a>
+        <a class="btn ghost" href="#download"><span data-i18n="hero.all">كل النسخ</span><svg class="ic flip"><use href="#i-arrow"/></svg></a>
       </div>
       <p class="meta reveal" style="--d:.35s" id="smartMeta"></p>
+      <button class="hint-sound reveal" style="--d:.45s" id="soundHint" type="button"><svg class="ic"><use href="#i-sound"/></svg><span data-i18n="hero.sound">شغّل الصوت وشوف الحلقة ترقص</span></button>
       <div class="scroll-hint" aria-hidden="true"><span data-i18n="hero.scroll">انزل</span><i></i></div>
     </section>
 
-    <!-- 02 Sound / features -->
+    <!-- 02 Features -->
     <section class="panel features" id="features" data-scene="1">
       <div class="head reveal">
         <span class="eyebrow"><b>02</b><span data-i18n="feat.eyebrow">الصوت</span></span>
         <h2 data-i18n="feat.title">كل اللي تحتاجه حتى تسمع</h2>
+        <p class="sub" data-i18n="feat.sub">بسيط من برة، وقوي من جوة.</p>
       </div>
-      <ol class="feature-list">
-        <li class="reveal"><span class="n">01</span><div><h3 data-i18n="f1.t">بحث سريع</h3><p data-i18n="f1.d">أي أغنية أو فنان، والتشغيل يبدي خلال ثواني.</p></div></li>
-        <li class="reveal"><span class="n">02</span><div><h3 data-i18n="f2.t">بدون إنترنت</h3><p data-i18n="f2.d">نزّل أغنية أو قائمة كاملة وسمعها وين ما تكون.</p></div></li>
-        <li class="reveal"><span class="n">03</span><div><h3 data-i18n="f3.t">قوائم مشتركة</h3><p data-i18n="f3.d">سوّي قائمة وية أصدقائك، الكل يضيف، والتعديلات توصل للكل.</p></div></li>
-        <li class="reveal"><span class="n">04</span><div><h3 data-i18n="f4.t">كلمات الأغاني</h3><p data-i18n="f4.d">كلمات متزامنة وية الصوت سطر بسطر.</p></div></li>
-        <li class="reveal"><span class="n">05</span><div><h3 data-i18n="f5.t">استيراد القوائم</h3><p data-i18n="f5.d">الصق رابط قائمة Spotify أو YouTube وتنضاف.</p></div></li>
-        <li class="reveal"><span class="n">06</span><div><h3 data-i18n="f6.t">سجل مثل اليوتيوب</h3><p data-i18n="f6.d">الأحدث فوق، ومقسوم حسب اليوم، ورتّب أغانيك بالسحب.</p></div></li>
-      </ol>
+      <ul class="feature-grid">
+        <li class="glass reveal"><svg class="fi"><use href="#i-search"/></svg><h3 data-i18n="f1.t">بحث سريع</h3><p data-i18n="f1.d">أي أغنية أو فنان، والتشغيل يبدي خلال ثواني.</p></li>
+        <li class="glass reveal" style="--d:.05s"><svg class="fi"><use href="#i-offline"/></svg><h3 data-i18n="f2.t">بدون إنترنت</h3><p data-i18n="f2.d">نزّل أغنية أو قائمة كاملة وسمعها وين ما تكون.</p></li>
+        <li class="glass reveal" style="--d:.1s"><svg class="fi"><use href="#i-shared"/></svg><h3 data-i18n="f3.t">قوائم مشتركة</h3><p data-i18n="f3.d">سوّي قائمة وية أصدقائك، الكل يضيف، والتعديلات توصل للكل.</p></li>
+        <li class="glass reveal" style="--d:.15s"><svg class="fi"><use href="#i-lyrics"/></svg><h3 data-i18n="f4.t">كلمات الأغاني</h3><p data-i18n="f4.d">كلمات متزامنة وية الصوت سطر بسطر.</p></li>
+        <li class="glass reveal" style="--d:.2s"><svg class="fi"><use href="#i-import"/></svg><h3 data-i18n="f5.t">استيراد القوائم</h3><p data-i18n="f5.d">الصق رابط قائمة Spotify أو YouTube وتنضاف.</p></li>
+        <li class="glass reveal" style="--d:.25s"><svg class="fi"><use href="#i-history"/></svg><h3 data-i18n="f6.t">سجل مثل اليوتيوب</h3><p data-i18n="f6.d">الأحدث فوق، ومقسوم حسب اليوم، ورتّب أغانيك بالسحب.</p></li>
+      </ul>
     </section>
 
     <!-- 03 Devices -->
@@ -92,31 +122,57 @@
         <p class="sub" data-i18n="dev.sub">اربط جوالك بالكمبيوتر أو التلفاز مرة وحدة، وكلشي يتزامن وحده على الواي فاي.</p>
       </div>
       <div class="device-tags">
-        <div class="tag reveal"><b data-i18n="dev.phone">الجوال</b><small data-i18n="dev.phoneD">أندرويد 7 وأحدث</small></div>
-        <div class="tag reveal" style="--d:.1s"><b data-i18n="dev.pc">الكمبيوتر</b><small data-i18n="dev.pcD">ويندوز 10 و 11</small></div>
-        <div class="tag reveal" style="--d:.2s"><b data-i18n="dev.tv">التلفاز</b><small data-i18n="dev.tvD">Android TV بالريموت</small></div>
+        <div class="tag reveal"><svg class="ic"><use href="#i-phone"/></svg><b data-i18n="dev.phone">الجوال</b><small data-i18n="dev.phoneD">أندرويد 7 وأحدث</small></div>
+        <div class="tag reveal" style="--d:.1s"><svg class="ic"><use href="#i-pc"/></svg><b data-i18n="dev.pc">الكمبيوتر</b><small data-i18n="dev.pcD">ويندوز 10 و 11</small></div>
+        <div class="tag reveal" style="--d:.2s"><svg class="ic"><use href="#i-tv"/></svg><b data-i18n="dev.tv">التلفاز</b><small data-i18n="dev.tvD">Android TV بالريموت</small></div>
       </div>
       <ul class="chips reveal">
-        <li data-i18n="dev.c1">شريط «يشتغل على» الجهاز الثاني</li>
-        <li data-i18n="dev.c2">تحكم بالكمبيوتر من الجوال</li>
-        <li data-i18n="dev.c3">بث للتلفاز</li>
-        <li data-i18n="dev.c4">تحديث تلقائي</li>
+        <li><svg class="ic"><use href="#i-bar"/></svg><span data-i18n="dev.c1">شريط «يشتغل على» الجهاز الثاني</span></li>
+        <li><svg class="ic"><use href="#i-remote"/></svg><span data-i18n="dev.c2">تحكم بالكمبيوتر من الجوال</span></li>
+        <li><svg class="ic"><use href="#i-cast"/></svg><span data-i18n="dev.c3">بث للتلفاز</span></li>
+        <li><svg class="ic"><use href="#i-update"/></svg><span data-i18n="dev.c4">تحديث تلقائي</span></li>
       </ul>
     </section>
 
-    <!-- 04 Screens -->
+    <!-- 04 Showcase -->
     <section class="panel screens" id="screens" data-scene="3">
       <div class="head reveal">
         <span class="eyebrow"><b>04</b><span data-i18n="scr.eyebrow">التطبيق</span></span>
-        <h2 data-i18n="scr.title">بسيط، سريع، وحلو</h2>
+        <h2 data-i18n="scr.title">شوفه بنفسك</h2>
       </div>
-      <div class="strip" id="strip">
-        <figure class="reveal"><img src="img/home.png" alt="" loading="lazy" width="600" height="1290"><figcaption data-i18n="scr.home">الرئيسية</figcaption></figure>
-        <figure class="reveal" style="--d:.05s"><img src="img/now-playing.png" alt="" loading="lazy" width="600" height="1290"><figcaption data-i18n="scr.np">شاشة التشغيل</figcaption></figure>
-        <figure class="reveal" style="--d:.1s"><img src="img/library.png" alt="" loading="lazy" width="600" height="1290"><figcaption data-i18n="scr.lists">القوائم</figcaption></figure>
-        <figure class="reveal" style="--d:.15s"><img src="img/settings.png" alt="" loading="lazy" width="600" height="1290"><figcaption data-i18n="scr.settings">الإعدادات</figcaption></figure>
-        <figure class="reveal" style="--d:.2s"><img src="img/search.png" alt="" loading="lazy" width="600" height="1290"><figcaption data-i18n="scr.search">البحث</figcaption></figure>
+      <div class="switch reveal" role="tablist">
+        <button class="sw active" data-mode="phone" role="tab"><svg class="ic"><use href="#i-phone"/></svg><span data-i18n="scr.phone">الجوال</span></button>
+        <button class="sw" data-mode="pc" role="tab"><svg class="ic"><use href="#i-pc"/></svg><span data-i18n="scr.pc">الكمبيوتر</span></button>
+        <i class="sw-pill"></i>
       </div>
+
+      <div class="stage reveal" id="stage" data-mode="phone">
+        <!-- Phones: a 3D carousel -->
+        <div class="carousel" id="carousel" tabindex="0" aria-roledescription="carousel">
+          <div class="phone-slide" data-cap="scr.home"><div class="phone"><img src="img/m-home.jpg" alt="" width="600" height="1290"></div></div>
+          <div class="phone-slide" data-cap="scr.np"><div class="phone"><img src="img/m-now-playing.jpg" alt="" width="600" height="1290"></div></div>
+          <div class="phone-slide" data-cap="scr.search"><div class="phone"><img src="img/m-search.jpg" alt="" width="600" height="1290" loading="lazy"></div></div>
+          <div class="phone-slide" data-cap="scr.lists"><div class="phone"><img src="img/m-library.jpg" alt="" width="600" height="1290" loading="lazy"></div></div>
+          <div class="phone-slide" data-cap="scr.history"><div class="phone"><img src="img/m-history.jpg" alt="" width="600" height="1290" loading="lazy"></div></div>
+          <div class="phone-slide" data-cap="scr.elsewhere"><div class="phone"><img src="img/m-playing-elsewhere.jpg" alt="" width="600" height="1290" loading="lazy"></div></div>
+          <div class="phone-slide" data-cap="scr.settings"><div class="phone"><img src="img/m-settings.jpg" alt="" width="600" height="1290" loading="lazy"></div></div>
+        </div>
+        <!-- Computer: a laptop that cross-fades screens -->
+        <div class="laptop" id="laptop">
+          <div class="lid"><div class="screen">
+            <img class="on" src="img/pc-liked.jpg" alt="" width="1600" height="1000" loading="lazy" data-cap="scr.pcLiked">
+            <img src="img/pc-playlist.jpg" alt="" width="1600" height="1000" loading="lazy" data-cap="scr.pcPlaylist">
+          </div></div>
+          <div class="base"><i></i></div>
+        </div>
+      </div>
+
+      <div class="stage-foot">
+        <button class="nav-btn" id="prevBtn" type="button" aria-label="Previous"><svg class="ic flip"><use href="#i-arrow"/></svg></button>
+        <div class="caption"><b id="capTitle"></b><span id="capText"></span></div>
+        <button class="nav-btn" id="nextBtn" type="button" aria-label="Next"><svg class="ic"><use href="#i-arrow"/></svg></button>
+      </div>
+      <div class="dots" id="dots"></div>
       <p class="note" data-i18n="scr.note">الأغاني والأغلفة بالصور أمثلة للعرض بس.</p>
     </section>
 
@@ -128,39 +184,39 @@
         <p class="sub" data-i18n="dl.sub">تحميل مباشر لآخر نسخة. إذا عندك نسخة قديمة، نصّب فوقها ومكتبتك تبقى.</p>
       </div>
       <div class="downloads">
-        <a class="dl reveal" data-key="pc" data-dl="pc" href="#">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7H3zM11.5 4.3 21 3v8.4h-9.5zM3 12.6h7.5v7L3 18.5zM11.5 12.6H21V21l-9.5-1.3z"/></svg>
+        <a class="dl glass reveal" data-key="pc" data-dl="pc" href="#">
+          <svg class="di solid"><use href="#i-windows"/></svg>
           <b data-i18n="dl.pc">كمبيوتر ويندوز</b>
           <small data-i18n="dl.pcReq">ويندوز 10 و 11 (64 بت)</small>
-          <span class="dl-foot"><span class="ver">—</span><span class="size"></span><span class="go" data-i18n="dl.btnExe">EXE</span></span>
+          <span class="dl-foot"><span class="ver">—</span><span class="size"></span><span class="go">EXE<svg class="ic"><use href="#i-down"/></svg></span></span>
         </a>
-        <a class="dl reveal" style="--d:.05s" data-key="standard" data-dl="standard" href="#">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v13h10V5zm4 14.5a1 1 0 1 0 2 0 1 1 0 0 0-2 0z"/></svg>
+        <a class="dl glass reveal" style="--d:.05s" data-key="standard" data-dl="standard" href="#">
+          <svg class="di"><use href="#i-phone"/></svg>
           <b data-i18n="dl.apk">جوال أندرويد</b>
           <small data-i18n="dl.apkReq">أندرويد 8 وأحدث</small>
-          <span class="dl-foot"><span class="ver">—</span><span class="size"></span><span class="go">APK</span></span>
+          <span class="dl-foot"><span class="ver">—</span><span class="size"></span><span class="go">APK<svg class="ic"><use href="#i-down"/></svg></span></span>
         </a>
-        <a class="dl reveal" style="--d:.1s" data-key="tv" data-dl="tv" href="#">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v9h16V7zm4 13h8v1.5H8z"/></svg>
+        <a class="dl glass reveal" style="--d:.1s" data-key="tv" data-dl="tv" href="#">
+          <svg class="di"><use href="#i-tv"/></svg>
           <b data-i18n="dl.tv">تلفاز Android TV</b>
           <small data-i18n="dl.tvReq">أندرويد 9 وأحدث · بالريموت</small>
-          <span class="dl-foot"><span class="ver">—</span><span class="size"></span><span class="go">APK</span></span>
+          <span class="dl-foot"><span class="ver">—</span><span class="size"></span><span class="go">APK<svg class="ic"><use href="#i-down"/></svg></span></span>
         </a>
-        <a class="dl reveal" style="--d:.15s" data-key="oldPhone" data-dl="oldPhone" href="#">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v12h8V5zm3 14a1 1 0 1 0 2 0 1 1 0 0 0-2 0z"/></svg>
+        <a class="dl glass reveal" style="--d:.15s" data-key="oldPhone" data-dl="oldPhone" href="#">
+          <svg class="di"><use href="#i-phone"/></svg>
           <b data-i18n="dl.old">جوالات قديمة</b>
           <small data-i18n="dl.oldReq">أندرويد 7</small>
-          <span class="dl-foot"><span class="ver">—</span><span class="size"></span><span class="go">APK</span></span>
+          <span class="dl-foot"><span class="ver">—</span><span class="size"></span><span class="go">APK<svg class="ic"><use href="#i-down"/></svg></span></span>
         </a>
-        <div class="dl soon reveal" style="--d:.2s">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5a4.3 4.3 0 0 0-3.4-1.8c-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8a4.5 4.5 0 0 0-3.8 2.3c-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2-1.1 2.8-2.3a9.5 9.5 0 0 0 1.3-2.6 4 4 0 0 1-2.5-3.8zM14.1 5.8A4 4 0 0 0 15 2.9a4.1 4.1 0 0 0-2.7 1.4 3.8 3.8 0 0 0-1 2.8 3.4 3.4 0 0 0 2.8-1.3z"/></svg>
+        <div class="dl glass soon reveal" style="--d:.2s">
+          <svg class="di solid"><use href="#i-apple"/></svg>
           <b>iPhone · iOS</b>
           <small data-i18n="dl.iosReq">نشتغل عليها</small>
           <span class="dl-foot"><span class="go" data-i18n="dl.soon">قريباً</span></span>
         </div>
       </div>
 
-      <div class="install reveal">
+      <div class="install glass reveal">
         <div class="tabs" role="tablist">
           <button class="tab active" data-tab="phone" role="tab" data-i18n="ins.phone">الجوال</button>
           <button class="tab" data-tab="tv" role="tab" data-i18n="ins.tv">التلفاز</button>
