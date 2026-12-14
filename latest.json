@@ -1,18 +1,18 @@
 {
   "android": {
-    "versionCode": 25,
-    "versionName": "1.12.1",
-    "tag": "v1.12.1",
-    "notes": "«اسمعوا سوية» صارت أثبت: كل جهاز يشغّل دائماً نفس أغنية الجلسة.",
+    "versionCode": 26,
+    "versionName": "1.13.0",
+    "tag": "v1.13.0",
+    "notes": "ملفك الشخصي (اسم ولون أفتار) + زر «اسمعوا سوية» بالرئيسية.",
     "files": {
-      "standard": "Pulse-1.12.1.apk",
-      "oldPhone": "Pulse-Old-Phone-1.12.1.apk",
-      "tv": "Pulse-TV-1.12.1.apk"
+      "standard": "Pulse-1.13.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.13.0.apk",
+      "tv": "Pulse-TV-1.13.0.apk"
     },
     "sha256": {
-      "standard": "dd8360250a2ad5335a9bbc42042e7f9c97a2c75d5ee856cc7136e5c8204283f9",
-      "oldPhone": "032d88fba52a4ec4338196b8c6e89917e243f33fc1189046076f89274acfcfe9",
-      "tv": "6ef598b2b471cd69022ddef24d7bdb83d89de695cf5ffe7a509a709efb523d55"
+      "standard": "fa4cf66b3321fea471f05e47121475c4a5830ce5cf63ac22758698c6c3e4e8ef",
+      "oldPhone": "91972c9480fe495d03c56ccf4cf776ff83e2f66440ca761fe1554ae5c034cb7d",
+      "tv": "5e7910726c537283b0f18fa6d12be15592983194b27126ca5c661a9dc3f1cbc0"
     }
   },
   "desktop": {
