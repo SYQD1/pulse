@@ -1,18 +1,18 @@
 {
   "android": {
-    "versionCode": 22,
-    "versionName": "1.11.1",
-    "tag": "v1.11.1",
-    "notes": "ربط الجوال بالكمبيوتر رجع يشتغل حتى لو لغة الجوال عربي، والأرقام صارت بالإنگليزي.",
+    "versionCode": 23,
+    "versionName": "1.11.2",
+    "tag": "v1.11.2",
+    "notes": "إعدادات جديدة: قائمة مرتبة بمجموعات، ورقم النسخة وحالة التحديث فوك.",
     "files": {
-      "standard": "Pulse-1.11.1.apk",
-      "oldPhone": "Pulse-Old-Phone-1.11.1.apk",
-      "tv": "Pulse-TV-1.11.1.apk"
+      "standard": "Pulse-1.11.2.apk",
+      "oldPhone": "Pulse-Old-Phone-1.11.2.apk",
+      "tv": "Pulse-TV-1.11.2.apk"
     },
     "sha256": {
-      "standard": "8d73d484f892b1e1d32da630ef027feea5d5e7463d0cfcb3a95c782e379ea27b",
-      "oldPhone": "8ad91f439356b8eae0e2676508e54422720c3652befde2caa104273da2f07f1c",
-      "tv": "1c27c879c63662162ecf6e06a377ccaf96819d382bfeb99a7474bfe86285b581"
+      "standard": "d86dbcce13b2823b172f115ad1f3b3d508bbd6e05de5bced9987d5a598991fb8",
+      "oldPhone": "74ab7f552b34ce440f3af86ef7099335f4d7981eb242fe7bd153aac281805269",
+      "tv": "854b061a7fea5ed2449566f2e9a62786da30b2203b2bb28f934bd1479cefa137"
     }
   },
   "desktop": {
