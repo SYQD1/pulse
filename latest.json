@@ -1,18 +1,18 @@
 {
   "android": {
-    "versionCode": 29,
-    "versionName": "1.16.0",
-    "tag": "v1.16.0",
-    "notes": "أربع ثيمات جديدة + رابط الدعوة يدخلك الجلسة مباشرة.",
+    "versionCode": 30,
+    "versionName": "1.17.0",
+    "tag": "v1.17.0",
+    "notes": "ثيم جديد: الأحمر الدموي.",
     "files": {
-      "standard": "Pulse-1.16.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.16.0.apk",
-      "tv": "Pulse-TV-1.16.0.apk"
+      "standard": "Pulse-1.17.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.17.0.apk",
+      "tv": "Pulse-TV-1.17.0.apk"
     },
     "sha256": {
-      "standard": "d4c64efafb9c84ef34c8d39a97cfaaa084c0f5ae5d63ec619e945c42ffb2ec3e",
-      "oldPhone": "15d2bf07aa304690888091e6a41534f56e56eb36c8285b2fef204e7cf0da9c99",
-      "tv": "71123e3193f0ca73cf82778bbf2cada7f5581d30e088702ca0a1f17de0d83793"
+      "standard": "037eb50417616c87af10fbfb65734479eaa50f196e80bc10b039f837d1e5d08d",
+      "oldPhone": "c5fdd02be3fa6ad52cff181e0877dcf4873d0c76f7b8159ac561ded773b0c977",
+      "tv": "c091ef6cf2cfed2fc92b1c2d77da3c88d7f88b2e9cc3b8be52ff6f716bc4ced7"
     }
   },
   "desktop": {

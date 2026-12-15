@@ -5,7 +5,7 @@
   const DL = `https://github.com/${REPO}/releases/download/`;
   // Used until latest.json arrives (or if it can't be reached).
   const FALLBACK = {
-    android: { versionName: '1.16.0', tag: 'v1.16.0', files: { standard: 'Pulse-1.16.0.apk', oldPhone: 'Pulse-Old-Phone-1.16.0.apk', tv: 'Pulse-TV-1.16.0.apk' } },
+    android: { versionName: '1.17.0', tag: 'v1.17.0', files: { standard: 'Pulse-1.17.0.apk', oldPhone: 'Pulse-Old-Phone-1.17.0.apk', tv: 'Pulse-TV-1.17.0.apk' } },
     desktop: { version: '1.9.0', tag: 'v1.16.0', file: 'Pulse-Setup-1.9.0.exe' },
   };
 
@@ -38,9 +38,10 @@
     'scr.settings': 'Settings', 'scr.settingsD': 'Clean, grouped and simple.',
     'scr.pcLiked': 'Liked songs on Windows', 'scr.pcLikedD': 'Your library, big screen.',
     'scr.pcPlaylist': 'Playlists', 'scr.pcPlaylistD': 'Reorder, share and cast from the player bar.',
-    'th.title': 'Pick your colours', 'th.sub': 'Five themes on the phone app. Tap one to see everything change.',
+    'th.title': 'Pick your colours', 'th.sub': 'Six themes on the phone app. Tap one to see everything change.',
     'th.neon': 'Neon Pulse', 'th.neonD': 'Energetic and modern', 'th.velvet': 'Midnight Velvet', 'th.velvetD': 'Immersive and premium',
     'th.sunset': 'Sunset Groove', 'th.sunsetD': 'Warm and vibrant', 'th.cyber': 'Cyber Electric', 'th.cyberD': 'Sleek and clean',
+    'th.blood': 'Blood Red', 'th.bloodD': 'Jet black and dramatic',
     'th.gold': 'Pulse Gold', 'th.goldD': 'The original',
     'scr.note': 'Songs and covers in the screenshots are examples only.',
     'dl.eyebrow': 'Download', 'dl.title': 'Pick your device',
