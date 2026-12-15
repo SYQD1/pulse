@@ -1,18 +1,18 @@
 {
   "android": {
-    "versionCode": 26,
-    "versionName": "1.13.0",
-    "tag": "v1.13.0",
-    "notes": "ملفك الشخصي (اسم ولون أفتار) + زر «اسمعوا سوية» بالرئيسية.",
+    "versionCode": 27,
+    "versionName": "1.14.0",
+    "tag": "v1.14.0",
+    "notes": "رئيسية جديدة + صورة للحساب.",
     "files": {
-      "standard": "Pulse-1.13.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.13.0.apk",
-      "tv": "Pulse-TV-1.13.0.apk"
+      "standard": "Pulse-1.14.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.14.0.apk",
+      "tv": "Pulse-TV-1.14.0.apk"
     },
     "sha256": {
-      "standard": "fa4cf66b3321fea471f05e47121475c4a5830ce5cf63ac22758698c6c3e4e8ef",
-      "oldPhone": "91972c9480fe495d03c56ccf4cf776ff83e2f66440ca761fe1554ae5c034cb7d",
-      "tv": "5e7910726c537283b0f18fa6d12be15592983194b27126ca5c661a9dc3f1cbc0"
+      "standard": "d70cc46a8f5632c9d8fa1bc5901d9cf99c5a1b26b912797adf406405138476d2",
+      "oldPhone": "09c42a0d84744b485aab14248298041e7b940f67eec60e85b3f2c7a038f422fc",
+      "tv": "4346f01cae3707df6ba5cbba0340fb216cede5f702a2e7e1f01fd2d372c7d9ba"
     }
   },
   "desktop": {
