@@ -53,7 +53,7 @@
     <button class="btn ghost" id="copyBtn" type="button" data-t="copy">انسخ الرمز</button>
     <a class="btn primary" id="openBtn" href="#" data-t="open">افتح بـ Pulse</a>
     <div class="steps">
-      <div data-t="s1">1. على الجوال: اضغط الزر فوق واختار Pulse.</div>
+      <div data-t="s1">1. اضغط «افتح بـ Pulse» فوق (على الجوال أو الكمبيوتر).</div>
       <div data-t="s2">2. أو افتح Pulse ← شاشة التشغيل ← <b>اسمعوا سوية</b> (بالكمبيوتر: زر الأشخاص جنب الصوت).</div>
       <div data-t="s3">3. اكتب الرمز واضغط انضم.</div>
     </div>
@@ -67,15 +67,26 @@
       document.getElementById('code').textContent = ok ? code.slice(0, 3) + ' ' + code.slice(3) : '—';
       // Android: open the app straight away (falls back to this page if Pulse isn't installed).
       const open = document.getElementById('openBtn');
-      if (ok && /Android/i.test(navigator.userAgent)) {
-        open.href = 'intent://pulse-player-dev.pages.dev/listen?c=' + code + '#Intent;scheme=https;package=com.pulse.player;S.browser_fallback_url=' + encodeURIComponent(location.href) + ';end';
+      const ua = navigator.userAgent, q = new URLSearchParams(location.search);
+      const android = /Android/i.test(ua), windows = /Windows NT/i.test(ua);
+      if (ok && (android || windows)) {
+        // If Pulse isn't installed the phone comes back here with stay=1, so it never loops.
+        const back = location.origin + location.pathname + '?c=' + code + '&stay=1';
+        open.href = android
+          ? 'intent://pulse-player-dev.pages.dev/listen?c=' + code + '#Intent;scheme=https;package=com.pulse.player;S.browser_fallback_url=' + encodeURIComponent(back) + ';end'
+          : 'pulse://listen?c=' + code;
+        // Try by itself once; the button stays for browsers that want a tap first.
+        if (!q.get('stay') && !sessionStorage.getItem('tried-' + code)) {
+          try { sessionStorage.setItem('tried-' + code, '1'); } catch (_) {}
+          setTimeout(() => { location.href = open.href; }, 500);
+        }
       } else { open.style.display = 'none'; }
       const ring = document.getElementById('ring');
       for (let i = 0; i < 36; i++) { const b = document.createElement('i'); b.style.transform = 'rotate(' + i * 10 + 'deg)'; b.style.background = 'hsl(' + (190 + Math.abs(18 - i) / 18 * 140) + ' 95% 72%)'; b.style.animationDelay = (i % 6) * -0.18 + 's'; ring.appendChild(b); }
       const EN = {
         title: "Your friend is listening — join in", lead: 'With “Listen together” you hear the same song at the same moment, each on your own device, and anyone can play or add songs.',
         copy: 'Copy code', copied: 'Copied', open: 'Open in Pulse',
-        s1: '1. On your phone: tap the button above and pick Pulse.',
+        s1: '1. Press “Open in Pulse” above (phone or computer).',
         s2: '2. Or open Pulse → Now Playing → <b>Listen together</b> (on PC: the people button next to the volume).',
         s3: '3. Type the code and tap Join.', get: "I don't have Pulse — download it", doc: 'Pulse — Listen with me',
       };

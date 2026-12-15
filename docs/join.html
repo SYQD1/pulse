@@ -59,7 +59,7 @@
     <button class="btn ghost" id="copyBtn" type="button" data-t="copy">انسخ الرمز</button>
     <a class="btn primary" id="openBtn" href="#" data-t="open">افتح بـ Pulse</a>
     <div class="steps">
-      <div data-t="s1">1. على الجوال: اضغط الزر فوق واختار Pulse.</div>
+      <div data-t="s1">1. اضغط «افتح بـ Pulse» فوق (على الجوال أو الكمبيوتر).</div>
       <div data-t="s2">2. أو افتح Pulse ← المكتبة ← القوائم ← <b>انضم لقائمة مشتركة</b> (بالكمبيوتر: + ← Import ← Join a shared playlist).</div>
       <div data-t="s3">3. اكتب الرمز، وخلص.</div>
     </div>
@@ -74,8 +74,19 @@
       document.getElementById('code').textContent = code || '—';
       // Android: open the app straight away (falls back to this page if Pulse isn't installed).
       const open = document.getElementById('openBtn');
-      if (ok && /Android/i.test(navigator.userAgent)) {
-        open.href = 'intent://pulse-player-dev.pages.dev/join?c=' + c + '#Intent;scheme=https;package=com.pulse.player;S.browser_fallback_url=' + encodeURIComponent(location.href) + ';end';
+      const ua = navigator.userAgent, q = new URLSearchParams(location.search);
+      const android = /Android/i.test(ua), windows = /Windows NT/i.test(ua);
+      if (ok && (android || windows)) {
+        // If Pulse isn't installed the phone comes back here with stay=1, so it never loops.
+        const back = location.origin + location.pathname + '?c=' + c + '&stay=1';
+        open.href = android
+          ? 'intent://pulse-player-dev.pages.dev/join?c=' + c + '#Intent;scheme=https;package=com.pulse.player;S.browser_fallback_url=' + encodeURIComponent(back) + ';end'
+          : 'pulse://join?c=' + c;
+        // Try by itself once; the button stays for browsers that want a tap first.
+        if (!q.get('stay') && !sessionStorage.getItem('tried-' + c)) {
+          try { sessionStorage.setItem('tried-' + c, '1'); } catch (_) {}
+          setTimeout(() => { location.href = open.href; }, 500);
+        }
       } else { open.style.display = 'none'; }
       const ring = document.getElementById('ring');
       for (let i = 0; i < 36; i++) { const b = document.createElement('i'); b.style.transform = 'rotate(' + i * 10 + 'deg)'; b.style.background = 'hsl(' + (190 + Math.abs(18 - i) / 18 * 140) + ' 95% 72%)'; b.style.animationDelay = (i % 6) * -0.27 + 's'; ring.appendChild(b); }
@@ -83,7 +94,7 @@
         title: 'A friend invited you to a shared playlist',
         lead: 'With Pulse, you can both add and remove songs in the same playlist, and every change shows up for everyone.',
         copy: 'Copy code', copied: 'Copied', open: 'Open in Pulse',
-        s1: '1. On your phone: tap the button above and pick Pulse.',
+        s1: '1. Press “Open in Pulse” above (phone or computer).',
         s2: '2. Or open Pulse → Library → Playlists → <b>Join a shared playlist</b> (on PC: + → Import → Join a shared playlist).',
         s3: '3. Type the code. Done.',
         get: "I don't have Pulse — download it",

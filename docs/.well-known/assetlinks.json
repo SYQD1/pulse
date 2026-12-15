@@ -1,0 +1,38 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pulse.player",
+      "sha256_cert_fingerprints": [
+        "F0:C9:76:FC:39:69:95:DA:F6:45:1D:D0:E0:E2:77:3F:1C:A9:4C:FE:66:DD:8C:7C:36:9E:3A:ED:42:38:0F:C2"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pulse.player.oldphone",
+      "sha256_cert_fingerprints": [
+        "F0:C9:76:FC:39:69:95:DA:F6:45:1D:D0:E0:E2:77:3F:1C:A9:4C:FE:66:DD:8C:7C:36:9E:3A:ED:42:38:0F:C2"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pulse.player.tv",
+      "sha256_cert_fingerprints": [
+        "F0:C9:76:FC:39:69:95:DA:F6:45:1D:D0:E0:E2:77:3F:1C:A9:4C:FE:66:DD:8C:7C:36:9E:3A:ED:42:38:0F:C2"
+      ]
+    }
+  }
+]

@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 28,
-    "versionName": "1.15.0",
-    "tag": "v1.15.0",
-    "notes": "تصليح «اسمعوا سوية» + مكتبة جديدة.",
+    "versionCode": 29,
+    "versionName": "1.16.0",
+    "tag": "v1.16.0",
+    "notes": "أربع ثيمات جديدة + رابط الدعوة يدخلك الجلسة مباشرة.",
     "files": {
-      "standard": "Pulse-1.15.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.15.0.apk",
-      "tv": "Pulse-TV-1.15.0.apk"
+      "standard": "Pulse-1.16.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.16.0.apk",
+      "tv": "Pulse-TV-1.16.0.apk"
     },
     "sha256": {
-      "standard": "b094a99744d8200dc159b3e637de2f15f3e83e6bc17fad2378f3bf6cce447179",
-      "oldPhone": "b4766e2d9e9191258b4ffa78f38c771b25b4a0167be87a67c7ba3b0aecbf15a1",
-      "tv": "b65a3c3737d2825dccf151444eafe2d950f4da19f95d289b2d5ed9ae3b56f6c5"
+      "standard": "d4c64efafb9c84ef34c8d39a97cfaaa084c0f5ae5d63ec619e945c42ffb2ec3e",
+      "oldPhone": "15d2bf07aa304690888091e6a41534f56e56eb36c8285b2fef204e7cf0da9c99",
+      "tv": "71123e3193f0ca73cf82778bbf2cada7f5581d30e088702ca0a1f17de0d83793"
     }
   },
   "desktop": {
-    "version": "1.8.2",
-    "tag": "v1.15.0",
-    "file": "Pulse-Setup-1.8.2.exe",
-    "sha256": "0d1b4c1c130c6a257bfe36a9644d5f00d31dad5811bc3a5e12709801e11c3b08",
-    "notes": "Listen together plays the right song, and songs start faster.",
-    "date": "2026-12-15T14:40:15Z"
+    "version": "1.9.0",
+    "tag": "v1.16.0",
+    "file": "Pulse-Setup-1.9.0.exe",
+    "sha256": "61d899b0d4ffc549df6abd6be4e71f3bfea02fb31806b98c7e0df3323a8aba46",
+    "notes": "Listen together invites open Pulse and join by themselves.",
+    "date": "2026-12-15T16:01:24Z"
   }
 }
