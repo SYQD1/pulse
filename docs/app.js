@@ -38,6 +38,10 @@
     'scr.settings': 'Settings', 'scr.settingsD': 'Clean, grouped and simple.',
     'scr.pcLiked': 'Liked songs on Windows', 'scr.pcLikedD': 'Your library, big screen.',
     'scr.pcPlaylist': 'Playlists', 'scr.pcPlaylistD': 'Reorder, share and cast from the player bar.',
+    'th.title': 'Pick your colours', 'th.sub': 'Five themes on the phone app. Tap one to see everything change.',
+    'th.neon': 'Neon Pulse', 'th.neonD': 'Energetic and modern', 'th.velvet': 'Midnight Velvet', 'th.velvetD': 'Immersive and premium',
+    'th.sunset': 'Sunset Groove', 'th.sunsetD': 'Warm and vibrant', 'th.cyber': 'Cyber Electric', 'th.cyberD': 'Sleek and clean',
+    'th.gold': 'Pulse Gold', 'th.goldD': 'The original',
     'scr.note': 'Songs and covers in the screenshots are examples only.',
     'dl.eyebrow': 'Download', 'dl.title': 'Pick your device',
     'dl.sub': 'Direct download of the latest version. Already have Pulse? Install over it and your library stays.',
@@ -97,6 +101,18 @@
     localStorage.setItem('pulse-site-lang', lang);
     applyLang();
   });
+
+  // ---------------------------------------------------------------- themes
+  const themes = document.getElementById('themes');
+  if (themes) {
+    const pick = (b) => {
+      themes.querySelectorAll('.th').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', String(x === b)); });
+      themes.querySelectorAll('img').forEach(i => i.classList.toggle('on', i.dataset.theme === b.dataset.theme));
+      themes.style.setProperty('--a', b.style.getPropertyValue('--a'));
+      themes.style.setProperty('--b', b.style.getPropertyValue('--b'));
+    };
+    themes.querySelectorAll('.th').forEach(b => b.addEventListener('click', () => pick(b)));
+  }
 
   // ---------------------------------------------------------------- downloads
   const links = {};

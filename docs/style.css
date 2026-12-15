@@ -203,6 +203,27 @@ html[lang="ar"] .hero h1 { letter-spacing: 0; line-height: 1.1; font-weight: 700
 .dots i.on { width: 26px; background: var(--spectrum); }
 .note { color: var(--faint); font-size: 12px; }
 
+/* Themes of the phone app */
+.themes { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; width: min(1040px, 100%); margin: 90px auto 10px; text-align: start; }
+.themes::before { content: ""; position: absolute; inset: -8% 0 -8% 40%; z-index: -1; background: radial-gradient(45% 45% at 40% 45%, var(--a), transparent 70%), radial-gradient(40% 40% at 70% 60%, var(--b), transparent 70%); opacity: .22; filter: blur(30px); }
+html[dir="rtl"] .themes::before { inset: -8% 40% -8% 0; }
+.themes h3 { font-size: clamp(26px, 3vw, 40px); line-height: 1.2; }
+.themes p { color: var(--muted); margin: 12px 0 22px; }
+.th-list { display: grid; gap: 8px; }
+.th { display: flex; align-items: center; gap: 14px; padding: 11px 14px; border-radius: 18px; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-align: start; cursor: pointer; transition: border-color .3s, background .3s; }
+.th i { flex: none; width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--b), var(--a)); }
+.th b { display: block; font-size: 15px; } .th small { color: var(--muted); font-size: 12.5px; }
+.th:hover { border-color: rgba(255, 255, 255, .2); }
+.th.on { border-color: var(--a); background: color-mix(in srgb, var(--a) 14%, transparent); }
+.themes-phones { display: flex; justify-content: center; align-items: flex-start; gap: 18px; }
+.themes-phones .phone::after { display: none; }
+.themes-phones .phone { position: relative; width: 47%; max-width: 235px; height: auto; aspect-ratio: 600 / 1290; }
+.themes-phones .back { margin-top: 44px; }
+.themes-phones img { position: absolute; inset: 0; opacity: 0; transition: opacity .6s var(--ease); }
+.themes-phones .phone img { inset: var(--pad, 7px); width: calc(100% - 2 * var(--pad, 7px)); height: calc(100% - 2 * var(--pad, 7px)); }
+.themes-phones img.on { opacity: 1; }
+@media (max-width: 820px) { .themes { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 60px; } .themes-phones { order: -1; } .themes-text { text-align: center; } .th-list { text-align: start; grid-template-columns: repeat(2, minmax(0, 1fr)); } .th { padding: 9px 10px; gap: 10px; } .th i { width: 26px; height: 26px; } .th b { font-size: 13.5px; } .th small { display: none; } .themes-phones .back { margin-top: 24px; } .themes-phones .phone { width: 40%; } }
+
 /* ------------------------------------------------------------ download */
 .download { display: flex; flex-direction: column; gap: 46px; }
 .downloads { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }

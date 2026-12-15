@@ -47,6 +47,21 @@
   </tr>
 </table>
 
+### 🎨 الثيمات (نسخة الجوال)
+
+خمس ثيمات، تختارها أول ما تحدّث، وتبدّلها بأي وقت من **الإعدادات ← الثيم**.
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/theme-neon.png" width="380"></td>
+    <td align="center"><img src="screenshots/theme-velvet.png" width="380"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/theme-sunset.png" width="380"></td>
+    <td align="center"><img src="screenshots/theme-cyber.png" width="380"></td>
+  </tr>
+</table>
+
 <sub>الأغاني والأغلفة بالصور أمثلة للعرض بس.</sub>
 
 ## المميزات
@@ -89,7 +104,7 @@
 <p align="center"><img src="screenshots/update-banner.png" width="240"><br><sub>شريط التحديث</sub></p>
 
 ### 🌙 تصميم
-- واجهة داكنة بلون ذهبي، وأنميشنات ناعمة.
+- واجهة داكنة وأنميشنات ناعمة، و**5 ثيمات** بالجوال: الذهبي، النيوني، المخمل، الغروب، والسايبر.
 - **عربي كامل** من اليمين لليسار، وإنگليزي.
 - نسخة خاصة **للتلفاز** تشتغل بالريموت.
 
