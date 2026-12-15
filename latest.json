@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 27,
-    "versionName": "1.14.0",
-    "tag": "v1.14.0",
-    "notes": "رئيسية جديدة + صورة للحساب.",
+    "versionCode": 28,
+    "versionName": "1.15.0",
+    "tag": "v1.15.0",
+    "notes": "تصليح «اسمعوا سوية» + مكتبة جديدة.",
     "files": {
-      "standard": "Pulse-1.14.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.14.0.apk",
-      "tv": "Pulse-TV-1.14.0.apk"
+      "standard": "Pulse-1.15.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.15.0.apk",
+      "tv": "Pulse-TV-1.15.0.apk"
     },
     "sha256": {
-      "standard": "d70cc46a8f5632c9d8fa1bc5901d9cf99c5a1b26b912797adf406405138476d2",
-      "oldPhone": "09c42a0d84744b485aab14248298041e7b940f67eec60e85b3f2c7a038f422fc",
-      "tv": "4346f01cae3707df6ba5cbba0340fb216cede5f702a2e7e1f01fd2d372c7d9ba"
+      "standard": "b094a99744d8200dc159b3e637de2f15f3e83e6bc17fad2378f3bf6cce447179",
+      "oldPhone": "b4766e2d9e9191258b4ffa78f38c771b25b4a0167be87a67c7ba3b0aecbf15a1",
+      "tv": "b65a3c3737d2825dccf151444eafe2d950f4da19f95d289b2d5ed9ae3b56f6c5"
     }
   },
   "desktop": {
-    "version": "1.8.1",
-    "tag": "v1.12.1",
-    "file": "Pulse-Setup-1.8.1.exe",
-    "sha256": "f3eb42093bd5f5ae98b05b9eef5dfb80dbc6e359bfd07b1ad78d55a6e9109f16",
-    "notes": "Listen together is steadier: every device always plays the session song.",
-    "date": "2026-12-14T22:45:35Z"
+    "version": "1.8.2",
+    "tag": "v1.15.0",
+    "file": "Pulse-Setup-1.8.2.exe",
+    "sha256": "0d1b4c1c130c6a257bfe36a9644d5f00d31dad5811bc3a5e12709801e11c3b08",
+    "notes": "Listen together plays the right song, and songs start faster.",
+    "date": "2026-12-15T14:40:15Z"
   }
 }
