@@ -1,18 +1,18 @@
 {
   "android": {
-    "versionCode": 30,
-    "versionName": "1.17.0",
-    "tag": "v1.17.0",
-    "notes": "ثيم جديد: الأحمر الدموي.",
+    "versionCode": 31,
+    "versionName": "1.18.0",
+    "tag": "v1.18.0",
+    "notes": "بحث جديد بالصور، مقترحات إلك، وتصليح الأغاني اللي توكف بعد دقيقة.",
     "files": {
-      "standard": "Pulse-1.17.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.17.0.apk",
-      "tv": "Pulse-TV-1.17.0.apk"
+      "standard": "Pulse-1.18.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.18.0.apk",
+      "tv": "Pulse-TV-1.18.0.apk"
     },
     "sha256": {
-      "standard": "037eb50417616c87af10fbfb65734479eaa50f196e80bc10b039f837d1e5d08d",
-      "oldPhone": "c5fdd02be3fa6ad52cff181e0877dcf4873d0c76f7b8159ac561ded773b0c977",
-      "tv": "c091ef6cf2cfed2fc92b1c2d77da3c88d7f88b2e9cc3b8be52ff6f716bc4ced7"
+      "standard": "0da4d5fd88f2b37729766ee747c16daf24cf9f424e7a58777fe6103cc13fe619",
+      "oldPhone": "138cf43be9c41d25778131ec7a9f5ce6d07e05ee68ac9d2de990c4bcac09951c",
+      "tv": "489407cb2312dc3e49e707baa343eb3ddc0c28c107096830149c577fb8470ce1"
     }
   },
   "desktop": {
