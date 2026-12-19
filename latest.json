@@ -16,11 +16,11 @@
     }
   },
   "desktop": {
-    "version": "1.9.0",
-    "tag": "v1.16.0",
-    "file": "Pulse-Setup-1.9.0.exe",
-    "sha256": "61d899b0d4ffc549df6abd6be4e71f3bfea02fb31806b98c7e0df3323a8aba46",
-    "notes": "Listen together invites open Pulse and join by themselves.",
-    "date": "2026-12-15T16:01:24Z"
+    "version": "1.10.0",
+    "tag": "v1.10.0-pc",
+    "file": "Pulse-Setup-1.10.0.exe",
+    "sha256": "e4eade7eaedda99b82ce471f62a67aec7abeecf91b1a96f36cdadf788b560f3a",
+    "notes": "Security and bug fixes: websites can no longer reach your computer through Pulse, and syncing no longer removes non-YouTube songs.",
+    "date": "2026-12-19T14:47:23Z"
   }
 }
