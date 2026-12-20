@@ -1,23 +1,23 @@
 {
   "android": {
-    "versionCode": 33,
-    "versionName": "1.18.2",
-    "tag": "v1.18.2",
-    "notes": "مكتبتك صارت بأمان: المزامنة ما تفرّغها بعد، ونسخة يومية على الجوال نفسه.",
+    "versionCode": 34,
+    "versionName": "1.19.0",
+    "tag": "v1.19.0",
+    "notes": "خلفيتك الخاصة: اختار صورة من جوالك وتصير خلفية Pulse. من الإعدادات ← الخلفية.",
     "files": {
-      "standard": "Pulse-1.18.2.apk",
-      "oldPhone": "Pulse-Old-Phone-1.18.2.apk",
-      "tv": "Pulse-TV-1.18.2.apk"
+      "standard": "Pulse-1.19.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.19.0.apk",
+      "tv": "Pulse-TV-1.19.0.apk"
     },
     "sha256": {
-      "standard": "3b5f35c10679244daaf49ca8a6c7c7fbf588d7852f5f73ce3c5b84ea6ff30c24",
-      "oldPhone": "4b08714ee756550aa687be4b179bdcdc6566ab60afdb3f7f2dba31a85c4cbd56",
-      "tv": "c0de5b0218a0b41a1b629ac4d039518fd0e65949271012d64443d6653f7d6c83"
+      "standard": "12019f7138620505d20219738f4ce9e8da85bbd0f3f71ebddb19ae35d63ff424",
+      "oldPhone": "77e4d9795c9f21ce7555ccfa16d25cd90058ac32a454621c3c747758f6692e12",
+      "tv": "c8b340bc843e3e6c0373db570978f68cb14c34d14a7cfed195d39c78545e7768"
     }
   },
   "desktop": {
     "version": "1.10.1",
-    "tag": "v1.18.2",
+    "tag": "v1.19.0",
     "file": "Pulse-Setup-1.10.1.exe",
     "sha256": "4d6ff76a482bbfd4f7595a47e7c00dcf32700ac3871aea71073102078f090353",
     "notes": "Syncing with your phone can no longer empty a library, and Pulse no longer runs code from the internet.",
