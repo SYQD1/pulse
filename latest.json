@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 32,
-    "versionName": "1.18.1",
-    "tag": "v1.18.1",
-    "notes": "تصليحات: البحث على أندرويد 7–12، «اسمعوا سوية» أثبت، والتنزيلات المقطوعة ما تنحفظ.",
+    "versionCode": 33,
+    "versionName": "1.18.2",
+    "tag": "v1.18.2",
+    "notes": "مكتبتك صارت بأمان: المزامنة ما تفرّغها بعد، ونسخة يومية على الجوال نفسه.",
     "files": {
-      "standard": "Pulse-1.18.1.apk",
-      "oldPhone": "Pulse-Old-Phone-1.18.1.apk",
-      "tv": "Pulse-TV-1.18.1.apk"
+      "standard": "Pulse-1.18.2.apk",
+      "oldPhone": "Pulse-Old-Phone-1.18.2.apk",
+      "tv": "Pulse-TV-1.18.2.apk"
     },
     "sha256": {
-      "standard": "3a55f1286e32f0bd38e389c7fb9385a4681aaa4fdf1edd29c8aca35ee08c3ea9",
-      "oldPhone": "142d90683d4a72daaf74130595c834ed8d6083251e8b3649cda37a4c6557a7b4",
-      "tv": "88fff75c1dd085f40e9457231e874f76fc742615f57cffe68c07690b8cd0b84a"
+      "standard": "3b5f35c10679244daaf49ca8a6c7c7fbf588d7852f5f73ce3c5b84ea6ff30c24",
+      "oldPhone": "4b08714ee756550aa687be4b179bdcdc6566ab60afdb3f7f2dba31a85c4cbd56",
+      "tv": "c0de5b0218a0b41a1b629ac4d039518fd0e65949271012d64443d6653f7d6c83"
     }
   },
   "desktop": {
-    "version": "1.10.0",
-    "tag": "v1.10.0-pc",
-    "file": "Pulse-Setup-1.10.0.exe",
-    "sha256": "e4eade7eaedda99b82ce471f62a67aec7abeecf91b1a96f36cdadf788b560f3a",
-    "notes": "Security and bug fixes: websites can no longer reach your computer through Pulse, and syncing no longer removes non-YouTube songs.",
-    "date": "2026-12-19T14:47:23Z"
+    "version": "1.10.1",
+    "tag": "v1.18.2",
+    "file": "Pulse-Setup-1.10.1.exe",
+    "sha256": "4d6ff76a482bbfd4f7595a47e7c00dcf32700ac3871aea71073102078f090353",
+    "notes": "Syncing with your phone can no longer empty a library, and Pulse no longer runs code from the internet.",
+    "date": "2026-12-20T22:42:54Z"
   }
 }
