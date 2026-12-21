@@ -1,23 +1,23 @@
 {
   "android": {
-    "versionCode": 34,
-    "versionName": "1.19.0",
-    "tag": "v1.19.0",
-    "notes": "خلفيتك الخاصة: اختار صورة من جوالك وتصير خلفية Pulse. من الإعدادات ← الخلفية.",
+    "versionCode": 35,
+    "versionName": "1.19.1",
+    "tag": "v1.19.1",
+    "notes": "8 خلفيات جاهزة تختار منها، وتصليح اختيار صورة للخلفية.",
     "files": {
-      "standard": "Pulse-1.19.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.19.0.apk",
-      "tv": "Pulse-TV-1.19.0.apk"
+      "standard": "Pulse-1.19.1.apk",
+      "oldPhone": "Pulse-Old-Phone-1.19.1.apk",
+      "tv": "Pulse-TV-1.19.1.apk"
     },
     "sha256": {
-      "standard": "12019f7138620505d20219738f4ce9e8da85bbd0f3f71ebddb19ae35d63ff424",
-      "oldPhone": "77e4d9795c9f21ce7555ccfa16d25cd90058ac32a454621c3c747758f6692e12",
-      "tv": "c8b340bc843e3e6c0373db570978f68cb14c34d14a7cfed195d39c78545e7768"
+      "standard": "410fbf8ab583013583bd0dd75e6cd0a0fabf8aec0040aa42c20949901854fc70",
+      "oldPhone": "3ba9182071c3b4514a05a7f5f605ae9ae7ac71c7a9ef7250bce068b196379c07",
+      "tv": "8983a7628482430f936c8a2c3fe16f5d4e3f22ade59506b20ca41bfaf0736884"
     }
   },
   "desktop": {
     "version": "1.10.1",
-    "tag": "v1.19.0",
+    "tag": "v1.19.1",
     "file": "Pulse-Setup-1.10.1.exe",
     "sha256": "4d6ff76a482bbfd4f7595a47e7c00dcf32700ac3871aea71073102078f090353",
     "notes": "Syncing with your phone can no longer empty a library, and Pulse no longer runs code from the internet.",

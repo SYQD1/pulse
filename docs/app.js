@@ -5,8 +5,8 @@
   const DL = `https://github.com/${REPO}/releases/download/`;
   // Used until latest.json arrives (or if it can't be reached).
   const FALLBACK = {
-    android: { versionName: '1.19.0', tag: 'v1.19.0', files: { standard: 'Pulse-1.19.0.apk', oldPhone: 'Pulse-Old-Phone-1.19.0.apk', tv: 'Pulse-TV-1.19.0.apk' } },
-    desktop: { version: '1.10.1', tag: 'v1.19.0', file: 'Pulse-Setup-1.10.1.exe' },
+    android: { versionName: '1.19.1', tag: 'v1.19.1', files: { standard: 'Pulse-1.19.1.apk', oldPhone: 'Pulse-Old-Phone-1.19.1.apk', tv: 'Pulse-TV-1.19.1.apk' } },
+    desktop: { version: '1.10.1', tag: 'v1.19.1', file: 'Pulse-Setup-1.10.1.exe' },
   };
 
   // ---------------------------------------------------------------- language
