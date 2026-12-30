@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 37,
-    "versionName": "1.20.1",
-    "tag": "v1.20.1",
-    "notes": "قوائم سبوتيفاي الطويلة تجي كلها، بدون نت يروح للأغاني الموجودة بجوالك، «اسمعوا سوية» ما توقف من تدوس «التالي»، وشريط صوت التلفاز يشتغل من الجوال.",
+    "versionCode": 38,
+    "versionName": "1.21.0",
+    "tag": "v1.21.0",
+    "notes": "الأغاني رجعت تكمل للآخر بعد ما چان يوتيوب يقطعها، وشاشة أغنية جديدة بغلاف أكبر وأزرار أكبر.",
     "files": {
-      "standard": "Pulse-1.20.1.apk",
-      "oldPhone": "Pulse-Old-Phone-1.20.1.apk",
-      "tv": "Pulse-TV-1.20.1.apk"
+      "standard": "Pulse-1.21.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.21.0.apk",
+      "tv": "Pulse-TV-1.21.0.apk"
     },
     "sha256": {
-      "standard": "cf55645cd50598aca90a482cc5d323d73f2bf589280dd1453a71069fd9d28cee",
-      "oldPhone": "ec271698742bc64d97c29d1915bd1b54efa65f635264a6c9872d0a37a966a593",
-      "tv": "4750c08c753c7ac92ae31888fb24523fcff55ed5e717400bc3ac3895195ae71d"
+      "standard": "79a6c373e411a25223ae8c684652a37adc9c5d068ca29c8b1b83581289278de7",
+      "oldPhone": "c92ad417bb73413cdd665e614eb86431e8ae0f1e0f27d5961564ed704e637d51",
+      "tv": "2f5bab87bac7b666ffe7b017e0ce668e14009f29bda8b0cacc19c28e7ebb3471"
     }
   },
   "desktop": {
-    "version": "1.11.0",
-    "tag": "v1.20.1",
-    "file": "Pulse-Setup-1.11.0.exe",
-    "sha256": "4f7352e35c517e86a6c568f72022e89890d6bb18ac829293bd5898e8ec9015e5",
-    "notes": "New theme: Liquid Glass, clear and see-through. Ready themes in Settings, and colors that really change the app. Listen together is steadier on weak internet.",
-    "date": "2026-12-30T15:18:29Z"
+    "version": "1.12.0",
+    "tag": "v1.21.0",
+    "file": "Pulse-Setup-1.12.0.exe",
+    "sha256": "b3000e8b7ab7d92aab0e46ce3834af9a4a7308adfe2ebaed9d59401f7a800630",
+    "notes": "Songs play to the end again after YouTube started cutting them off. Liquid Glass is black now, with the playing song reflected on it.",
+    "date": "2026-12-30T18:06:07Z"
   }
 }
