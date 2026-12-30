@@ -5,8 +5,8 @@
   const DL = `https://github.com/${REPO}/releases/download/`;
   // Used until latest.json arrives (or if it can't be reached).
   const FALLBACK = {
-    android: { versionName: '1.20.0', tag: 'v1.20.0', files: { standard: 'Pulse-1.20.0.apk', oldPhone: 'Pulse-Old-Phone-1.20.0.apk', tv: 'Pulse-TV-1.20.0.apk' } },
-    desktop: { version: '1.10.1', tag: 'v1.20.0', file: 'Pulse-Setup-1.10.1.exe' },
+    android: { versionName: '1.20.1', tag: 'v1.20.1', files: { standard: 'Pulse-1.20.1.apk', oldPhone: 'Pulse-Old-Phone-1.20.1.apk', tv: 'Pulse-TV-1.20.1.apk' } },
+    desktop: { version: '1.11.0', tag: 'v1.20.1', file: 'Pulse-Setup-1.11.0.exe' },
   };
 
   // ---------------------------------------------------------------- language
@@ -62,9 +62,14 @@
   document.querySelectorAll('[data-i18n]').forEach(el => { if (!(el.dataset.i18n in AR)) AR[el.dataset.i18n] = el.textContent; });
 
   // ?lang=ar or ?lang=en in the link picks the language (handy for sharing).
+  // Some browsers refuse to keep anything (private windows, blocked site data): the page works without it.
+  const kept = {
+    get: (k) => { try { return localStorage.getItem(k); } catch (_) { return null; } },
+    set: (k, v) => { try { localStorage.setItem(k, v); } catch (_) {} },
+  };
   const urlLang = new URLSearchParams(location.search).get('lang');
   let lang = (urlLang === 'ar' || urlLang === 'en') ? urlLang
-    : localStorage.getItem('pulse-site-lang') || ((navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'en');
+    : kept.get('pulse-site-lang') || ((navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'en');
   const tr = (k) => (lang === 'en' ? EN : AR)[k] ?? AR[k] ?? k;
 
   function applyLang() {
@@ -78,7 +83,7 @@
   }
   document.getElementById('langBtn').addEventListener('click', () => {
     lang = lang === 'ar' ? 'en' : 'ar';
-    localStorage.setItem('pulse-site-lang', lang);
+    kept.set('pulse-site-lang', lang);
     applyLang();
   });
 

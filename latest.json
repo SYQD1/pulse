@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 36,
-    "versionName": "1.20.0",
-    "tag": "v1.20.0",
-    "notes": "الأكثر استماعاً والعربي من سبوتيفاي، الدخول للغرفة برمز QR أو للقريبين بدون رابط، وأغاني تشبه اللي تسمعها. وتصليح مشاكل «اسمعوا سوية».",
+    "versionCode": 37,
+    "versionName": "1.20.1",
+    "tag": "v1.20.1",
+    "notes": "قوائم سبوتيفاي الطويلة تجي كلها، بدون نت يروح للأغاني الموجودة بجوالك، «اسمعوا سوية» ما توقف من تدوس «التالي»، وشريط صوت التلفاز يشتغل من الجوال.",
     "files": {
-      "standard": "Pulse-1.20.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.20.0.apk",
-      "tv": "Pulse-TV-1.20.0.apk"
+      "standard": "Pulse-1.20.1.apk",
+      "oldPhone": "Pulse-Old-Phone-1.20.1.apk",
+      "tv": "Pulse-TV-1.20.1.apk"
     },
     "sha256": {
-      "standard": "6af0960a68e279c7f359adff935555ed062e8654e4a4bde76877b08ac7c29f34",
-      "oldPhone": "e0338a54d5bea114adb0ba6a50b7758dedd84cffae0a583c429aea50ec4a1343",
-      "tv": "21590d455a0699456e654f44deba85999dde43f5d135af7b547dccd3846b93d3"
+      "standard": "cf55645cd50598aca90a482cc5d323d73f2bf589280dd1453a71069fd9d28cee",
+      "oldPhone": "ec271698742bc64d97c29d1915bd1b54efa65f635264a6c9872d0a37a966a593",
+      "tv": "4750c08c753c7ac92ae31888fb24523fcff55ed5e717400bc3ac3895195ae71d"
     }
   },
   "desktop": {
-    "version": "1.10.1",
-    "tag": "v1.20.0",
-    "file": "Pulse-Setup-1.10.1.exe",
-    "sha256": "4d6ff76a482bbfd4f7595a47e7c00dcf32700ac3871aea71073102078f090353",
-    "notes": "Syncing with your phone can no longer empty a library, and Pulse no longer runs code from the internet.",
-    "date": "2026-12-20T22:42:54Z"
+    "version": "1.11.0",
+    "tag": "v1.20.1",
+    "file": "Pulse-Setup-1.11.0.exe",
+    "sha256": "4f7352e35c517e86a6c568f72022e89890d6bb18ac829293bd5898e8ec9015e5",
+    "notes": "New theme: Liquid Glass, clear and see-through. Ready themes in Settings, and colors that really change the app. Listen together is steadier on weak internet.",
+    "date": "2026-12-30T15:18:29Z"
   }
 }

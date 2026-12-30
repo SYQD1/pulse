@@ -85,7 +85,9 @@
         const inside = /Instagram|FBAN|FBAV|FB_IAB|Messenger|TikTok|musical_ly|BytedanceWebview|Snapchat|Twitter|; wv\)/i.test(ua);
         if (android && inside) document.getElementById('inside').hidden = false;
         // Try by itself once; the button stays for browsers that want a tap first.
-        if (!q.get('stay') && !q.get('next') && !sessionStorage.getItem('tried-' + code)) {
+        // (A browser that keeps nothing throws here: the page must go on without it.)
+        const tried = (() => { try { return sessionStorage.getItem('tried-' + code); } catch (_) { return null; } })();
+        if (!q.get('stay') && !q.get('next') && !tried) {
           try { sessionStorage.setItem('tried-' + code, '1'); } catch (_) {}
           setTimeout(() => { location.href = open.href; }, 500);
         }
