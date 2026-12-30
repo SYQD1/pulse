@@ -16,11 +16,11 @@
     }
   },
   "desktop": {
-    "version": "1.12.0",
-    "tag": "v1.21.0",
-    "file": "Pulse-Setup-1.12.0.exe",
-    "sha256": "b3000e8b7ab7d92aab0e46ce3834af9a4a7308adfe2ebaed9d59401f7a800630",
-    "notes": "Songs play to the end again after YouTube started cutting them off. Liquid Glass is black now, with the playing song reflected on it.",
-    "date": "2026-12-30T18:06:07Z"
+    "version": "1.12.1",
+    "tag": "v1.12.1-pc",
+    "file": "Pulse-Setup-1.12.1.exe",
+    "sha256": "9bbb97e6f0d888d12ede1e14ee1d2555dc096a08be30c4efcb9df1e7cf616ef3",
+    "notes": "A power cut can't empty your library any more, and Pulse keeps a copy of it for every day, the last three.",
+    "date": "2026-12-30T20:26:35Z"
   }
 }
