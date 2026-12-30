@@ -1,23 +1,23 @@
 {
   "android": {
-    "versionCode": 35,
-    "versionName": "1.19.1",
-    "tag": "v1.19.1",
-    "notes": "8 خلفيات جاهزة تختار منها، وتصليح اختيار صورة للخلفية.",
+    "versionCode": 36,
+    "versionName": "1.20.0",
+    "tag": "v1.20.0",
+    "notes": "الأكثر استماعاً والعربي من سبوتيفاي، الدخول للغرفة برمز QR أو للقريبين بدون رابط، وأغاني تشبه اللي تسمعها. وتصليح مشاكل «اسمعوا سوية».",
     "files": {
-      "standard": "Pulse-1.19.1.apk",
-      "oldPhone": "Pulse-Old-Phone-1.19.1.apk",
-      "tv": "Pulse-TV-1.19.1.apk"
+      "standard": "Pulse-1.20.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.20.0.apk",
+      "tv": "Pulse-TV-1.20.0.apk"
     },
     "sha256": {
-      "standard": "410fbf8ab583013583bd0dd75e6cd0a0fabf8aec0040aa42c20949901854fc70",
-      "oldPhone": "3ba9182071c3b4514a05a7f5f605ae9ae7ac71c7a9ef7250bce068b196379c07",
-      "tv": "8983a7628482430f936c8a2c3fe16f5d4e3f22ade59506b20ca41bfaf0736884"
+      "standard": "6af0960a68e279c7f359adff935555ed062e8654e4a4bde76877b08ac7c29f34",
+      "oldPhone": "e0338a54d5bea114adb0ba6a50b7758dedd84cffae0a583c429aea50ec4a1343",
+      "tv": "21590d455a0699456e654f44deba85999dde43f5d135af7b547dccd3846b93d3"
     }
   },
   "desktop": {
     "version": "1.10.1",
-    "tag": "v1.19.1",
+    "tag": "v1.20.0",
     "file": "Pulse-Setup-1.10.1.exe",
     "sha256": "4d6ff76a482bbfd4f7595a47e7c00dcf32700ac3871aea71073102078f090353",
     "notes": "Syncing with your phone can no longer empty a library, and Pulse no longer runs code from the internet.",

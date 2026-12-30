@@ -40,6 +40,8 @@
     .btn.ghost{background:rgba(255,255,255,.06);color:var(--ink);border:1px solid var(--line);height:40px;font-size:13.5px}
     .steps{text-align:start;color:var(--muted);margin:22px 0 4px;display:grid;gap:9px;font-size:14.5px}
     .steps b{color:#7cf0ff}
+    .inside{font-size:14px;padding:12px 14px;margin-top:12px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.04)}
+    .inside b{color:var(--ink)}
     .get{display:block;margin-top:18px;color:#7cf0ff;font-size:14px;text-decoration:none}
     .lang{position:fixed;top:16px;inset-inline-end:16px;height:34px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.07);border:0;color:var(--ink);font-weight:600;cursor:pointer}
       .ring.list i{animation-duration:1.6s}
@@ -58,6 +60,7 @@
     <div class="code" id="code">—</div>
     <button class="btn ghost" id="copyBtn" type="button" data-t="copy">انسخ الرمز</button>
     <a class="btn primary" id="openBtn" href="#" data-t="open">افتح بـ Pulse</a>
+    <p class="inside" id="inside" data-t="inside" hidden>إذا ما انفتح التطبيق: دوس على النقاط الثلاث <b>⋮</b> فوق، واختار <b>«فتح في المتصفح»</b>.</p>
     <div class="steps">
       <div data-t="s1">1. اضغط «افتح بـ Pulse» فوق (على الجوال أو الكمبيوتر).</div>
       <div data-t="s2">2. أو افتح Pulse ← المكتبة ← القوائم ← <b>انضم لقائمة مشتركة</b> (بالكمبيوتر: + ← Import ← Join a shared playlist).</div>
@@ -79,11 +82,17 @@
       if (ok && (android || windows)) {
         // If Pulse isn't installed the phone comes back here with stay=1, so it never loops.
         const back = location.origin + location.pathname + '?c=' + c + '&stay=1';
+        // First the usual Pulse; if the phone doesn't have that one, any other edition of Pulse (old phones).
+        const other = 'intent://join?c=' + c + '#Intent;scheme=pulse;S.browser_fallback_url=' + encodeURIComponent(back) + ';end';
         open.href = android
-          ? 'intent://pulse-player-dev.pages.dev/join?c=' + c + '#Intent;scheme=https;package=com.pulse.player;S.browser_fallback_url=' + encodeURIComponent(back) + ';end'
+          ? 'intent://pulse-player-dev.pages.dev/join?c=' + c + '#Intent;scheme=https;package=com.pulse.player;S.browser_fallback_url=' + encodeURIComponent(location.origin + location.pathname + '?c=' + c + '&next=1') + ';end'
           : 'pulse://join?c=' + c;
+        if (android && q.get('next') && !q.get('stay')) { open.href = other; setTimeout(() => { location.href = other; }, 100); }
+        // Instagram, TikTok and the like open links inside themselves and may block the jump: say how to get out.
+        const inside = /Instagram|FBAN|FBAV|FB_IAB|Messenger|TikTok|musical_ly|BytedanceWebview|Snapchat|Twitter|; wv\)/i.test(ua);
+        if (android && inside) document.getElementById('inside').hidden = false;
         // Try by itself once; the button stays for browsers that want a tap first.
-        if (!q.get('stay') && !sessionStorage.getItem('tried-' + c)) {
+        if (!q.get('stay') && !q.get('next') && !sessionStorage.getItem('tried-' + c)) {
           try { sessionStorage.setItem('tried-' + c, '1'); } catch (_) {}
           setTimeout(() => { location.href = open.href; }, 500);
         }
@@ -94,6 +103,7 @@
         title: 'A friend invited you to a shared playlist',
         lead: 'With Pulse, you can both add and remove songs in the same playlist, and every change shows up for everyone.',
         copy: 'Copy code', copied: 'Copied', open: 'Open in Pulse',
+        inside: 'If the app doesn’t open: tap the three dots <b>⋮</b> at the top and choose <b>“Open in browser”</b>.',
         s1: '1. Press “Open in Pulse” above (phone or computer).',
         s2: '2. Or open Pulse → Library → Playlists → <b>Join a shared playlist</b> (on PC: + → Import → Join a shared playlist).',
         s3: '3. Type the code. Done.',
