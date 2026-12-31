@@ -1,23 +1,23 @@
 {
   "android": {
-    "versionCode": 39,
-    "versionName": "1.22.0",
-    "tag": "v1.22.0",
-    "notes": "فديو قصير بالخلفية والأزرار تاخذ ألوانه، ووضع السينما، وقائمة انتظار، وغرفة بكل قائمة مشتركة.",
+    "versionCode": 40,
+    "versionName": "1.23.0",
+    "tag": "v1.23.0",
+    "notes": "خلفيتك تنعكس بالرئيسية كأنها على ماي، والألوان كلها منها، و«التركيز» بي كلمات الأغنية تحركها وتكبرها.",
     "files": {
-      "standard": "Pulse-1.22.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.22.0.apk",
-      "tv": "Pulse-TV-1.22.0.apk"
+      "standard": "Pulse-1.23.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.23.0.apk",
+      "tv": "Pulse-TV-1.23.0.apk"
     },
     "sha256": {
-      "standard": "c22fedf30a81a96b043aa11adbe17a6e0d366fce2aa112ee1143c555d1924b7b",
-      "oldPhone": "470e8ac3176356e9ebb690082efadf6b9b038e37e76aa1905481f48923d25841",
-      "tv": "fcbfbdcc28559633f27c6c7bf97837548302f271d978f66a10156da274b70923"
+      "standard": "816439a9ee2e5396a65371238467be359c591c21560ee296fc780b6fe426e983",
+      "oldPhone": "d796230442101c29eb00789f61b49daa929aed4c01a064c5ac6e3f9e1f5b2c52",
+      "tv": "4e6c79d7c9b82417f5d39a9c8cbac3e28e341a21fa2c3933880484eab11d95de"
     }
   },
   "desktop": {
     "version": "1.13.0",
-    "tag": "v1.22.0",
+    "tag": "v1.23.0",
     "file": "Pulse-Setup-1.13.0.exe",
     "sha256": "2a3afafd2aea1536d043e77aa965b1f6ec9576a446ffeb68e65c2785c8dd6586",
     "notes": "A real queue, songs that keep to the mood of the one before, and a room in each shared playlist.",
