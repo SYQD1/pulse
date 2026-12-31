@@ -1,26 +1,26 @@
 {
   "android": {
-    "versionCode": 38,
-    "versionName": "1.21.0",
-    "tag": "v1.21.0",
-    "notes": "الأغاني رجعت تكمل للآخر بعد ما چان يوتيوب يقطعها، وشاشة أغنية جديدة بغلاف أكبر وأزرار أكبر.",
+    "versionCode": 39,
+    "versionName": "1.22.0",
+    "tag": "v1.22.0",
+    "notes": "فديو قصير بالخلفية والأزرار تاخذ ألوانه، ووضع السينما، وقائمة انتظار، وغرفة بكل قائمة مشتركة.",
     "files": {
-      "standard": "Pulse-1.21.0.apk",
-      "oldPhone": "Pulse-Old-Phone-1.21.0.apk",
-      "tv": "Pulse-TV-1.21.0.apk"
+      "standard": "Pulse-1.22.0.apk",
+      "oldPhone": "Pulse-Old-Phone-1.22.0.apk",
+      "tv": "Pulse-TV-1.22.0.apk"
     },
     "sha256": {
-      "standard": "79a6c373e411a25223ae8c684652a37adc9c5d068ca29c8b1b83581289278de7",
-      "oldPhone": "c92ad417bb73413cdd665e614eb86431e8ae0f1e0f27d5961564ed704e637d51",
-      "tv": "2f5bab87bac7b666ffe7b017e0ce668e14009f29bda8b0cacc19c28e7ebb3471"
+      "standard": "c22fedf30a81a96b043aa11adbe17a6e0d366fce2aa112ee1143c555d1924b7b",
+      "oldPhone": "470e8ac3176356e9ebb690082efadf6b9b038e37e76aa1905481f48923d25841",
+      "tv": "fcbfbdcc28559633f27c6c7bf97837548302f271d978f66a10156da274b70923"
     }
   },
   "desktop": {
-    "version": "1.12.1",
-    "tag": "v1.12.1-pc",
-    "file": "Pulse-Setup-1.12.1.exe",
-    "sha256": "9bbb97e6f0d888d12ede1e14ee1d2555dc096a08be30c4efcb9df1e7cf616ef3",
-    "notes": "A power cut can't empty your library any more, and Pulse keeps a copy of it for every day, the last three.",
-    "date": "2026-12-30T20:26:35Z"
+    "version": "1.13.0",
+    "tag": "v1.22.0",
+    "file": "Pulse-Setup-1.13.0.exe",
+    "sha256": "2a3afafd2aea1536d043e77aa965b1f6ec9576a446ffeb68e65c2785c8dd6586",
+    "notes": "A real queue, songs that keep to the mood of the one before, and a room in each shared playlist.",
+    "date": "2026-12-31T05:19:48Z"
   }
 }
